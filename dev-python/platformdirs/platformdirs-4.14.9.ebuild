@@ -16,3 +16,9 @@ SLOT="0"
 LICENSE=""
 KEYWORDS="*"
 S="${WORKDIR}/platformdirs-4.14.9"
+
+src_prepare() {
+	default
+	# disable sbom nonsense
+	sed -i -e '/build\.hooks\.python-sbom/d' pyproject.toml || die
+}

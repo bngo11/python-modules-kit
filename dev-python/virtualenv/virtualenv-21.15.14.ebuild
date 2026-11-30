@@ -20,3 +20,9 @@ SLOT="0"
 LICENSE=""
 KEYWORDS="*"
 S="${WORKDIR}/virtualenv-21.15.14"
+
+src_prepare() {
+	default
+	# disable sbom nonsense
+	sed -i -e '/build\.hooks\.custom\.path/d' pyproject.toml || die
+}

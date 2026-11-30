@@ -8,8 +8,20 @@ virtualenv_and_deps:
         version: 3.18.0
     - platformdirs:
         du_pep517: hatchling
+        body: |
+          src_prepare() {
+            default
+            # disable sbom nonsense
+            sed -i -e '/build\.hooks\.python-sbom/d' pyproject.toml || die
+          }
     - virtualenv:
         du_pep517: hatchling
+        body: |
+          src_prepare() {
+            default
+            # disable sbom nonsense
+            sed -i -e '/build\.hooks\.custom\.path/d' pyproject.toml || die
+          }
         pydeps:
           - distlib < 1
           - filelock < 4

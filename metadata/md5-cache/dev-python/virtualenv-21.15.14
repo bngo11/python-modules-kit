@@ -10,4 +10,4 @@ REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 python_tar
 SLOT=0
 SRC_URI=https://files.pythonhosted.org/packages/20/e2/3f823c1394acf9e22d1f0e700d0edf3398209e99c04f69bcd50c279913ea/virtualenv-21.15.14.tar.gz -> virtualenv-21.15.14.tar.gz
 _eclasses_=distutils-r1	0bb17ad57b19f436c3852b0897ad7a08	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	b2c915190b051f55a23b9354b9849847	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	5bbb250a8d0b8f4496dcef8e8c1c1a8a	python-utils-r1	89d946015dea2829c7554116a61cae96	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
-_md5_=7a2b316a8e206e4f48942229be75e9be
+_md5_=5d0b935d79041e442555a69a2323f2cc
