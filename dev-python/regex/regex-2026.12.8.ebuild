@@ -8,7 +8,7 @@ inherit distutils-r1
 
 DESCRIPTION="Alternative regular expression module, to replace re."
 HOMEPAGE="None https://pypi.org/project/regex/"
-SRC_URI="https://files.pythonhosted.org/packages/c6/ce/00ee9dca7b505c0a7a75f887f45d85869d1f38c136ee6ef40c1da2939235/regex-2026.12.6.tar.gz -> regex-2026.12.6.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/39/cf/07491202f8d68f879107319bf5cce7fff868b2fef58536644fc3701ff7e4/regex-2026.12.8.tar.gz -> regex-2026.12.8.tar.gz"
 
 DEPEND=""
 RDEPEND="python_targets_python2_7? ( dev-python/regex-compat )"
@@ -16,4 +16,4 @@ IUSE="python_targets_python2_7"
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/regex-2026.12.6"
+S="${WORKDIR}/regex-2026.12.8"

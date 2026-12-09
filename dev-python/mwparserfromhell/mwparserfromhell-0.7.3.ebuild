@@ -8,7 +8,7 @@ inherit distutils-r1
 
 DESCRIPTION="MWParserFromHell is a parser for MediaWiki wikicode"
 HOMEPAGE="None https://pypi.org/project/mwparserfromhell/"
-SRC_URI="https://files.pythonhosted.org/packages/eb/e1/4e4b53fd838b82061243222d6123ddaf6176278b1ad7058382a1312cb7ae/mwparserfromhell-0.7.2.tar.gz -> mwparserfromhell-0.7.2.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/3e/84/dfdd4ef77d40c0abf3ad9b45cc6298ff5ce086edecb950255821cd20c917/mwparserfromhell-0.7.3.tar.gz -> mwparserfromhell-0.7.3.tar.gz"
 
 DEPEND=""
 RDEPEND="python_targets_python2_7? ( dev-python/mwparserfromhell-compat )"
@@ -16,4 +16,4 @@ IUSE="python_targets_python2_7"
 SLOT="0"
 LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/mwparserfromhell-0.7.2"
+S="${WORKDIR}/mwparserfromhell-0.7.3"

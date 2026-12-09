@@ -12,7 +12,7 @@ HOMEPAGE="
 	https://github.com/davidhalter/parso/
 	https://pypi.org/project/parso/
 "
-SRC_URI="https://files.pythonhosted.org/packages/30/4b/90c937815137d43ce71ba043cd3566221e9df6b9c805f24b5d138c9d40a7/parso-0.8.7.tar.gz -> parso-0.8.7.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/ff/1d/073adceefd3968825e8523143076c24a21046414d0079b830ae5474eb7cb/parso-0.8.8.tar.gz -> parso-0.8.8.tar.gz"
 
 LICENSE="MIT"
 SLOT="0"

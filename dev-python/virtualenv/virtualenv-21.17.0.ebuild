@@ -8,7 +8,7 @@ inherit distutils-r1
 
 DESCRIPTION="Virtual Python Environment builder"
 HOMEPAGE="None https://pypi.org/project/virtualenv/"
-SRC_URI="https://files.pythonhosted.org/packages/9e/6c/e31a792707522130d4952a6a02c685514a31aee339bb88537badb39b021b/virtualenv-21.16.0.tar.gz -> virtualenv-21.16.0.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/47/77/f1cb571f5845aaa6ae7a846a9a3b8a1b16d7050efdf202895268a13a58a5/virtualenv-21.17.0.tar.gz -> virtualenv-21.17.0.tar.gz"
 
 DEPEND=""
 RDEPEND="
@@ -19,7 +19,7 @@ IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/virtualenv-21.16.0"
+S="${WORKDIR}/virtualenv-21.17.0"
 
 src_prepare() {
 	default

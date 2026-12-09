@@ -8,7 +8,7 @@ inherit distutils-r1
 
 DESCRIPTION="Import, export, process, analyze and view triangular meshes."
 HOMEPAGE="None https://pypi.org/project/trimesh/"
-SRC_URI="https://files.pythonhosted.org/packages/98/38/e6dfd38aec853a6699a1fd765c68d47fdacdb562761d80a5dd0cef85f6d1/trimesh-5.2.2.tar.gz -> trimesh-5.2.2.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/38/5c/a44a056dfad83e735762fb8b3dcb1975a79999128669d5302ce983cd956a/trimesh-5.2.3.tar.gz -> trimesh-5.2.3.tar.gz"
 
 DEPEND=""
 RDEPEND="
@@ -33,4 +33,4 @@ IUSE=""
 SLOT="0"
 LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/trimesh-5.2.2"
+S="${WORKDIR}/trimesh-5.2.3"
