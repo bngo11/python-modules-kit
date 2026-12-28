@@ -13,7 +13,7 @@ HOMEPAGE="
 	https://github.com/fabioz/PyDev.Debugger/
 	https://pypi.org/project/pydevd/
 "
-SRC_URI="https://files.pythonhosted.org/packages/6f/ae/d8020162aed46bef5394ce6a4cb5afaa4c3307371ff70339e3e61dd9b109/pydevd-3.5.0.tar.gz -> pydevd-3.5.0.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/7d/35/c7130620859e2a21c8ca47316877aa6496d6227170a15dc605bce2adef09/pydevd-4.0.0.tar.gz -> pydevd-4.0.0.tar.gz"
 
 LICENSE="EPL-1.0"
 SLOT="0"

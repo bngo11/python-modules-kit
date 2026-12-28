@@ -8,14 +8,14 @@ inherit distutils-r1
 
 DESCRIPTION="Read key-value pairs from a .env file and set them as environment variables"
 HOMEPAGE="None https://pypi.org/project/python-dotenv/"
-SRC_URI="https://files.pythonhosted.org/packages/74/26/2fbeedb218a787a5eea551c7532cac4e009f83d689dd2faa0d0353473f86/python_dotenv-1.2.4.tar.gz -> python_dotenv-1.2.4.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/82/6c/4ad2b1fd498588b670e69dede1e18e9e12674789105b7bf0e373abbd06f2/python_dotenv-1.2.5.tar.gz -> python_dotenv-1.2.5.tar.gz"
 
 DEPEND=""
 IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/python_dotenv-1.2.4"
+S="${WORKDIR}/python_dotenv-1.2.5"
 
 DOCS=( CHANGELOG.md README.md )
 python_install() {

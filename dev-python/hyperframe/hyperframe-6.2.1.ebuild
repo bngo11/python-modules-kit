@@ -8,11 +8,11 @@ inherit distutils-r1
 
 DESCRIPTION="Pure-Python HTTP/2 framing"
 HOMEPAGE="None https://pypi.org/project/hyperframe/"
-SRC_URI="https://files.pythonhosted.org/packages/02/e7/94f8232d4a74cc99514c13a9f995811485a6903d48e5d952771ef6322e30/hyperframe-6.1.0.tar.gz -> hyperframe-6.1.0.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/e1/6c/ff793f5b8bc5e8548f83a26ef776df7490610cd7a6d0678319b3d6aa4e7b/hyperframe-6.2.1.tar.gz -> hyperframe-6.2.1.tar.gz"
 
 DEPEND=""
 IUSE=""
 SLOT="0"
-LICENSE="MIT"
+LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/hyperframe-6.1.0"
+S="${WORKDIR}/hyperframe-6.2.1"

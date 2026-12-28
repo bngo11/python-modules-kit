@@ -8,11 +8,11 @@ inherit distutils-r1
 
 DESCRIPTION="Identify specific nodes in a JSON document (RFC 6901) "
 HOMEPAGE="https://github.com/stefankoegl/python-json-pointer https://pypi.org/project/jsonpointer/"
-SRC_URI="https://files.pythonhosted.org/packages/46/cb/2c3112a061a718d93866c2555dad1e9d53865e4703d0f3be550d252b277b/jsonpointer-3.12.tar.gz -> jsonpointer-3.12.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/db/9c/b1914e246ab90ff7eee219784af6251debfa22afd154178f914943aa698a/jsonpointer-3.13.tar.gz -> jsonpointer-3.13.tar.gz"
 
 DEPEND="dev-python/setuptools[${PYTHON_USEDEP}]"
 IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/jsonpointer-3.12"
+S="${WORKDIR}/jsonpointer-3.13"
