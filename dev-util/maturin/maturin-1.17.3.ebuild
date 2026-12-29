@@ -847,7 +847,7 @@ https://crates.io/api/v1/crates/zopfli/0.8.4/download -> zopfli-0.8.4.crate
 https://crates.io/api/v1/crates/zstd/0.14.5/download -> zstd-0.14.5.crate
 https://crates.io/api/v1/crates/zstd-safe/8.4.0/download -> zstd-safe-8.4.0.crate
 https://crates.io/api/v1/crates/zstd-sys/2.2.0+zstd.1.6.0/download -> zstd-sys-2.2.0+zstd.1.6.0.crate
-https://files.pythonhosted.org/packages/89/17/39cd6bba018da98310eae72f30312d867c72b2aabe73a11fc6fccb1e6a9a/maturin-1.17.1.tar.gz -> maturin-1.17.1.tar.gz
+https://files.pythonhosted.org/packages/98/53/4427f05786a3c7bc83b7bad8ee4ddad0895cd10eb048908673b61318cd24/maturin-1.17.3.tar.gz -> maturin-1.17.3.tar.gz
 $(cargo_crate_uris ${CRATES})"
 
 DEPEND="
@@ -858,4 +858,4 @@ IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/maturin-1.17.1"
+S="${WORKDIR}/maturin-1.17.3"

@@ -7,12 +7,27 @@ virtualenv_and_deps:
     - filelock:
         version: 3.18.0
     - platformdirs:
-        du_pep517: hatchling
+        du_pep517: flit
         body: |
-          src_prepare() {
-            default
-            # disable sbom nonsense
-            sed -i -e '/build\.hooks\.python-sbom/d' pyproject.toml || die
+          src_configure() {
+                  grep -q 'build-backend = ".*hatchling' pyproject.toml ||
+                          die "Upstream changed build-backend, recheck"
+                  # write a custom pyproject.toml to ease setuptools bootstrap
+                  cat > pyproject.toml <<-EOF || die
+                          [build-system]
+                          requires = ["flit_core >=3.2,<4"]
+                          build-backend = "flit_core.buildapi"
+
+                          [project]
+                          name = "${PN}"
+                          version = "${PV}"
+                          description = 'A small Python package for determining appropriate platform-specific dirs, e.g. a "user data dir".'
+                  EOF
+                  # sigh
+                  cat > src/platformdirs/version.py <<-EOF || die
+                          __version__ = version = '${PV}'
+                          __version_tuple__ = version_tuple = (${PV//./, })
+                  EOF
           }
     - virtualenv:
         du_pep517: hatchling
