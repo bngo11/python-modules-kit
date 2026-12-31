@@ -8,7 +8,7 @@ inherit distutils-r1
 
 DESCRIPTION="python library for reading and writing collada documents"
 HOMEPAGE="None https://pypi.org/project/pycollada/"
-SRC_URI="https://files.pythonhosted.org/packages/5a/8d/52a5364a17eb96129962cae8d3ee7658775e085ad0ba38388684ad5944e9/pycollada-0.9.3.tar.gz -> pycollada-0.9.3.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/b6/91/ff63643c76bb1ce159fe3383efe826e9f15057763d4f2b9ff0a3cf87d98e/pycollada-0.10.0.tar.gz -> pycollada-0.10.0.tar.gz"
 
 DEPEND=""
 RDEPEND="
@@ -19,4 +19,4 @@ IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/pycollada-0.9.3"
+S="${WORKDIR}/pycollada-0.10.0"

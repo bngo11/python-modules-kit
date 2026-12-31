@@ -8,7 +8,7 @@ inherit distutils-r1
 
 DESCRIPTION="Classes Without Boilerplate"
 HOMEPAGE="None https://pypi.org/project/attrs/"
-SRC_URI="https://files.pythonhosted.org/packages/9a/8e/82a0fe20a541c03148528be8cac2408564a6c9a0cc7e9171802bc1d26985/attrs-26.1.0.tar.gz -> attrs-26.1.0.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/66/87/815d4a9039fe91f01dfdc85910dd6abf5ff54b2c31b81b90f7f68c8a0566/attrs-26.2.0.tar.gz -> attrs-26.2.0.tar.gz"
 
 DEPEND="
 	dev-python/hatch-vcs[${PYTHON_USEDEP}]
@@ -17,4 +17,4 @@ IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/attrs-26.1.0"
+S="${WORKDIR}/attrs-26.2.0"
