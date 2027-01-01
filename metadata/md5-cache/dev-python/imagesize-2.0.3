@@ -1,0 +1,14 @@
+BDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+DEFINED_PHASES=compile install prepare unpack
+DESCRIPTION=Get image size from headers (BMP/PNG/JPEG/JPEG2000/GIF/TIFF/SVG/Netpbm/WebP/AVIF/HEIC/HEIF)
+EAPI=7
+HOMEPAGE=https://github.com/shibukawa/imagesize_py https://pypi.org/project/imagesize/
+IUSE=python_targets_python3_14 python_targets_python3_12
+KEYWORDS=*
+LICENSE=MIT
+RDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
+SLOT=0
+SRC_URI=https://files.pythonhosted.org/packages/d3/9d/359f17f5ae3682c84451cd211d56bf01b4daa7fceb5ccb64be31a8b43d03/imagesize-2.0.3-py3-none-any.whl -> imagesize-2.0.3-py3-none-any.whl
+_eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	python-wheel	aa2630941762a316ec1be9f3bc3b6364	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=7387031e05b4448f6399586571758885
