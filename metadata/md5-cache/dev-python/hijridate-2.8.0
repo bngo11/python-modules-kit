@@ -9,6 +9,6 @@ LICENSE=MIT
 RDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
 REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
 SLOT=0
-SRC_URI=https://files.pythonhosted.org/packages/bd/38/4a7649d146ad91bbcf6b41b765c8508e4908c745bb686fced456b31a6472/hijridate-2.7.0-py3-none-any.whl -> hijridate-2.7.0-py3-none-any.whl
+SRC_URI=https://files.pythonhosted.org/packages/44/94/5dbd2cfd17955b75f3c94993cca593f9e88137e3879d401d8523468a43bf/hijridate-2.8.0-py3-none-any.whl -> hijridate-2.8.0-py3-none-any.whl
 _eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	python-wheel	aa2630941762a316ec1be9f3bc3b6364	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
-_md5_=bc0c8d645fea9946aa77a7c1dfdce346
+_md5_=089db5a2dd981e18da840eead4dc7f24
