@@ -3,17 +3,12 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="hatchling"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Universal character encoding detector"
-HOMEPAGE="None https://pypi.org/project/chardet/"
-SRC_URI="https://files.pythonhosted.org/packages/56/25/a608572652722e09ece8dcc078b86ecb4a6d21d5b6e8cec99c76ff5c38cf/chardet-7.8.0.tar.gz -> chardet-7.8.0.tar.gz"
+HOMEPAGE="https://github.com/chardet/chardet https://pypi.org/project/chardet/"
+SRC_URI="https://files.pythonhosted.org/packages/59/19/700d651d8c439d5558b909276bb4c957b5b0da5096b142a0ade252b7dab9/chardet-7.8.0-py3-none-any.whl -> chardet-7.8.0-py3-none-any.whl"
 
-DEPEND=""
-RDEPEND="python_targets_python2_7? ( dev-python/chardet-compat )"
-IUSE="python_targets_python2_7"
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/chardet-7.8.0"

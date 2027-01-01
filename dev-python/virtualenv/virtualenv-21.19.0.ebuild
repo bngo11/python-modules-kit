@@ -3,26 +3,18 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="hatchling"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Virtual Python Environment builder"
-HOMEPAGE="None https://pypi.org/project/virtualenv/"
-SRC_URI="https://files.pythonhosted.org/packages/d8/fe/7ffc0db3b7c8b7e0dcfbfd5e4299022eaf6d49dcb826fd7fb3e614bce2ba/virtualenv-21.19.0.tar.gz -> virtualenv-21.19.0.tar.gz"
+HOMEPAGE="https://github.com/pypa/virtualenv https://pypi.org/project/virtualenv/"
+SRC_URI="https://files.pythonhosted.org/packages/03/a2/03d05e41314b1367e214637e4a0fd1d9da95f419fe79207302cb6f5635ea/virtualenv-21.19.0-py3-none-any.whl -> virtualenv-21.19.0-py3-none-any.whl"
 
-DEPEND=""
 RDEPEND="
-	<dev-python/distlib-1[${PYTHON_USEDEP}]
-	<dev-python/filelock-4[${PYTHON_USEDEP}]
-	<dev-python/platformdirs-5[${PYTHON_USEDEP}]"
-IUSE=""
+	dev-python/distlib[${PYTHON_USEDEP}]
+	dev-python/filelock[${PYTHON_USEDEP}]
+	dev-python/packaging[${PYTHON_USEDEP}]
+	dev-python/platformdirs[${PYTHON_USEDEP}]
+	dev-python/python-discovery[${PYTHON_USEDEP}]"
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/virtualenv-21.19.0"
-
-src_prepare() {
-	default
-	# disable sbom nonsense
-	sed -i -e '/build\.hooks\.custom\.path/d' pyproject.toml || die
-}

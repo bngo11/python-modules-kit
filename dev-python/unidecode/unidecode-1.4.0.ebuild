@@ -2,18 +2,13 @@
 
 EAPI=7
 
-DISTUTILS_USE_PEP517=setuptools
-PYTHON_COMPAT=( python3+ pypy3 )
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-inherit distutils-r1
-
-DESCRIPTION="Module providing ASCII transliterations of Unicode text"
+DESCRIPTION="ASCII transliterations of Unicode text"
 HOMEPAGE="https://pypi.org/project/Unidecode/"
-SRC_URI="https://files.pythonhosted.org/packages/94/7d/a8a765761bbc0c836e397a2e48d498305a865b70a8600fd7a942e85dcf63/Unidecode-1.4.0.tar.gz -> Unidecode-1.4.0.tar.gz"
-S="${WORKDIR}/Unidecode-${PV}"
+SRC_URI="https://files.pythonhosted.org/packages/8f/b7/559f59d57d18b44c6d1250d2eeaa676e028b9c527431f5d0736478a73ba1/Unidecode-1.4.0-py3-none-any.whl -> Unidecode-1.4.0-py3-none-any.whl"
 
-LICENSE="GPL-2+"
 SLOT="0"
+LICENSE="GPL-2+"
 KEYWORDS="*"
-
-distutils_enable_tests unittest

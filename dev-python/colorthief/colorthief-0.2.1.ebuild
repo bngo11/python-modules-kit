@@ -2,20 +2,13 @@
 
 EAPI=7
 
-DISTUTILS_USE_PEP517=setuptools
-PYTHON_COMPAT=( python3+ pypy3 )
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-inherit distutils-r1
+DESCRIPTION="A module for grabbing the color palette from an image."
+HOMEPAGE="https://github.com/fengsp/color-thief-py https://pypi.org/project/colorthief/"
+SRC_URI="https://files.pythonhosted.org/packages/56/18/be03b7058e65f9df479b14e7af4e73945ce311e07aaad45cf2536e14791a/colorthief-0.2.1-py2.py3-none-any.whl -> colorthief-0.2.1-py2.py3-none-any.whl"
 
-DESCRIPTION="Emoji for Python"
-HOMEPAGE="
-	https://github.com/fengsp/color-thief-py/
-	https://pypi.org/project/colorthief/
-"
-SRC_URI="https://files.pythonhosted.org/packages/b6/b2/b55b741f7a7d1299d23e1c635f00f6c57ea4d2e9b76d09e1fc5ea3ca9921/colorthief-0.2.1.tar.gz -> colorthief-0.2.1.tar.gz"
-
-LICENSE="BSD"
 SLOT="0"
+LICENSE="BSD"
 KEYWORDS="*"
-
-distutils_enable_tests pytest

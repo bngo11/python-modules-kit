@@ -2,18 +2,14 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy3 )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="Simple DNS resolver for asyncio"
-HOMEPAGE="None https://pypi.org/project/aiodns/"
-SRC_URI="https://files.pythonhosted.org/packages/9b/22/a2d928e0e42baad0471d12ec44c71152ac870486e8298dddb2893b888c29/aiodns-4.0.4.tar.gz -> aiodns-4.0.4.tar.gz"
+HOMEPAGE="https://pypi.org/project/aiodns/"
+SRC_URI="https://files.pythonhosted.org/packages/7f/70/72e4ab117425ccdc4d10bd523a94c1baa051a15586057d64a4c6888f9e3f/aiodns-4.0.4-py3-none-any.whl -> aiodns-4.0.4-py3-none-any.whl"
 
-DEPEND="dev-python/setuptools[${PYTHON_USEDEP}]"
-RDEPEND=">=dev-python/pycares-3[${PYTHON_USEDEP}]"
-IUSE=""
+RDEPEND="dev-python/pycares[${PYTHON_USEDEP}]"
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/aiodns-4.0.4"

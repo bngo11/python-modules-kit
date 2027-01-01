@@ -3,16 +3,12 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Low-level, pure Python DBus protocol wrapper."
-HOMEPAGE="None https://pypi.org/project/jeepney/"
-SRC_URI="https://files.pythonhosted.org/packages/7b/6f/357efd7602486741aa73ffc0617fb310a29b588ed0fd69c2399acbb85b0c/jeepney-0.9.0.tar.gz -> jeepney-0.9.0.tar.gz"
+HOMEPAGE="https://gitlab.com/takluyver/jeepney https://pypi.org/project/jeepney/"
+SRC_URI="https://files.pythonhosted.org/packages/b2/a3/e137168c9c44d18eff0376253da9f1e9234d0239e0ee230d2fee6cea8e55/jeepney-0.9.0-py3-none-any.whl -> jeepney-0.9.0-py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/jeepney-0.9.0"

@@ -3,16 +3,12 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Core utilities for Python packages"
-HOMEPAGE="None https://pypi.org/project/packaging/"
-SRC_URI="https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz -> packaging-26.4.tar.gz"
+HOMEPAGE="https://github.com/pypa/packaging https://pypi.org/project/packaging/"
+SRC_URI="https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl -> packaging-26.4-py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="Apache-2.0 BSD-2"
 KEYWORDS="*"
-S="${WORKDIR}/packaging-26.4"

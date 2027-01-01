@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="flit"
 inherit distutils-r1
 
 DESCRIPTION="Various helpers to pass trusted data to untrusted environments and back"
-HOMEPAGE="None https://pypi.org/project/itsdangerous/"
+HOMEPAGE="https://github.com/pallets/itsdangerous/ https://pypi.org/project/itsdangerous/"
 SRC_URI="https://files.pythonhosted.org/packages/9c/cb/8ac0172223afbccb63986cc25049b154ecfb5e85932587206f42317be31d/itsdangerous-2.2.0.tar.gz -> itsdangerous-2.2.0.tar.gz"
 
 DEPEND=""

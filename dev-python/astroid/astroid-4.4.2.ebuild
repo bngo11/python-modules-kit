@@ -6,7 +6,7 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="Abstract Syntax Tree for logilab packages"
-HOMEPAGE="None https://pypi.org/project/astroid/"
+HOMEPAGE="https://pypi.org/project/astroid/"
 SRC_URI="https://files.pythonhosted.org/packages/29/c5/305d7512148b4d40b012a34edd6d448e27532bc2070d206ef0d1b503b574/astroid-4.4.2.tar.gz -> astroid-4.4.2.tar.gz"
 
 DEPEND=""

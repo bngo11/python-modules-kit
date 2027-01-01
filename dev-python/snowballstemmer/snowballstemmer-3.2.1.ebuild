@@ -1,17 +1,14 @@
 # Distributed under the terms of the GNU General Public License v2
 
-EAPI=5
+EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy{,3} )
-DISTUTILS_USE_PEP517=setuptools
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-inherit distutils-r1
+DESCRIPTION="This package provides 38 stemmers for 36 languages generated from Snowball algorithms."
+HOMEPAGE="https://github.com/snowballstem/snowball https://pypi.org/project/snowballstemmer/"
+SRC_URI="https://files.pythonhosted.org/packages/c6/1b/9a7e232c5b4b9bfb260c9967c6439417cc7ce34e1b2fd5220ae54d4f63c1/snowballstemmer-3.2.1-py3-none-any.whl -> snowballstemmer-3.2.1-py3-none-any.whl"
 
-DESCRIPTION="Stemmer algorithms generated from Snowball algorithms"
-HOMEPAGE="https://github.com/shibukawa/snowball_py https://pypi.org/project/snowballstemmer/"
-SRC_URI="https://files.pythonhosted.org/packages/d3/f5/04e7d0d3e5a8c4cb340e79379b84660ef9e68d080d786e56bbfe8a4a9eac/snowballstemmer-3.2.1.tar.gz -> snowballstemmer-3.2.1.tar.gz"
-
-LICENSE="BSD"
 SLOT="0"
+LICENSE=""
 KEYWORDS="*"
-IUSE=""

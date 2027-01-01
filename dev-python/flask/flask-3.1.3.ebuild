@@ -6,7 +6,7 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="A simple framework for building complex web applications."
-HOMEPAGE="None https://pypi.org/project/Flask/"
+HOMEPAGE="https://github.com/pallets/flask/ https://pypi.org/project/Flask/"
 SRC_URI="https://files.pythonhosted.org/packages/26/00/35d85dcce6c57fdc871f3867d465d780f302a175ea360f62533f12b27e2b/flask-3.1.3.tar.gz -> flask-3.1.3.tar.gz"
 
 DEPEND=""
@@ -21,6 +21,6 @@ RDEPEND="
 	$(python_gen_cond_dep '>=dev-python/importlib-metadata-3.6.0[${PYTHON_USEDEP}]' python3_9)"
 IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="BSD"
 KEYWORDS="*"
 S="${WORKDIR}/flask-3.1.3"

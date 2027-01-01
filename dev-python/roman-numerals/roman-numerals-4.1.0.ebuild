@@ -2,17 +2,13 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy3 )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="Manipulate well-formed Roman numerals"
-HOMEPAGE="None https://pypi.org/project/roman-numerals/"
-SRC_URI="https://files.pythonhosted.org/packages/ae/f9/41dc953bbeb056c17d5f7a519f50fdf010bd0553be2d630bc69d1e022703/roman_numerals-4.1.0.tar.gz -> roman_numerals-4.1.0.tar.gz"
+HOMEPAGE="https://pypi.org/project/roman-numerals/"
+SRC_URI="https://files.pythonhosted.org/packages/04/54/6f679c435d28e0a568d8e8a7c0a93a09010818634c3c3907fc98d8983770/roman_numerals-4.1.0-py3-none-any.whl -> roman_numerals-4.1.0-py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="CC0-1.0"
 KEYWORDS="*"
-S="${WORKDIR}/roman_numerals-${PV}"

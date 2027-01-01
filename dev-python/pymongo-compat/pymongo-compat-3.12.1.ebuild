@@ -6,7 +6,7 @@ PYTHON_COMPAT=( python2_7 )
 inherit distutils-r1
 
 DESCRIPTION="PyMongo - the Official MongoDB Python driver"
-HOMEPAGE="None https://pypi.org/project/pymongo/"
+HOMEPAGE="https://www.mongodb.org https://pypi.org/project/pymongo/"
 SRC_URI="https://files.pythonhosted.org/packages/5f/95/de771196bfc9449097e2d03aedc117d0f7a67a93be7e69b34d7b5e3e9bb0/pymongo-3.12.1.tar.gz -> pymongo-3.12.1.tar.gz"
 
 DEPEND=""
@@ -15,7 +15,7 @@ RDEPEND="!<dev-python/pymongo-4.0
 	kerberos? ( dev-python/pykerberos[${PYTHON_USEDEP}] )"
 IUSE="kerberos"
 SLOT="0"
-LICENSE=""
+LICENSE="Apache-2.0"
 KEYWORDS="*"
 S="${WORKDIR}/pymongo-3.12.1"
 

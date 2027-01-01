@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="World timezone definitions, modern and historical"
-HOMEPAGE="http://pythonhosted.org/pytz https://pypi.org/project/pytz/"
+HOMEPAGE="http://pythonhosted.org/pytz https://github.com/stub42/pytz.git https://pypi.org/project/pytz/"
 SRC_URI="https://files.pythonhosted.org/packages/f5/b0/168030b0bfcc334cf09fa3313afdb888d892c8a0027324683d1de0ec277e/pytz-2026.6.tar.gz -> pytz-2026.6.tar.gz"
 
 DEPEND="

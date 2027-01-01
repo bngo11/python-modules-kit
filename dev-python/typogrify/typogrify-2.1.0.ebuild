@@ -3,17 +3,13 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="hatchling"
-inherit distutils-r1
+inherit python-wheel
 
-DESCRIPTION="Filters for web typography, supporting Django & Jinja templates"
-HOMEPAGE="https://github.com/mintchaos/typogrify/"
-SRC_URI="https://files.pythonhosted.org/packages/93/8c/b73fe0050bbf67c172b7c6d0c74c356939de0e891e669667f20381c099a8/typogrify-2.1.0.tar.gz -> typogrify-2.1.0.tar.gz"
+DESCRIPTION="Filters to enhance web typography, including support for Django & Jinja templates"
+HOMEPAGE="https://github.com/justinmayer/typogrify https://pypi.org/project/typogrify/"
+SRC_URI="https://files.pythonhosted.org/packages/ab/7f/3221bc6bd429a78e37b96aac309a66512af35360b69c67d20bb5e4ef4e5b/typogrify-2.1.0-py3-none-any.whl -> typogrify-2.1.0-py3-none-any.whl"
 
-DEPEND=""
 RDEPEND="dev-python/smartypants[${PYTHON_USEDEP}]"
-IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
-S="${WORKDIR}/typogrify-2.1.0"

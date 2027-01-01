@@ -1,29 +1,14 @@
 # Distributed under the terms of the GNU General Public License v2
 
-EAPI=6
+EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy{,3} )
-DISTUTILS_USE_PEP517=setuptools
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-DESCRIPTION="pure-Python library for analyzing ELF files and DWARF debugging information"
-HOMEPAGE="https://pypi.org/project/pyelftools/ https://github.com/eliben/pyelftools"
-SRC_URI="https://files.pythonhosted.org/packages/a3/11/767522582afab1b884d277de0e6e011640cb9d7292a38694b4b1a1df1ae8/pyelftools-0.33.tar.gz -> pyelftools-0.33.tar.gz"
+DESCRIPTION="Library for analyzing ELF files and DWARF debugging information"
+HOMEPAGE="https://github.com/eliben/pyelftools https://pypi.org/project/pyelftools/"
+SRC_URI="https://files.pythonhosted.org/packages/46/2a/f9697576603dae937727827505a6126a066affb227034e77e6f9068910da/pyelftools-0.33-py3-none-any.whl -> pyelftools-0.33-py3-none-any.whl"
 
-LICENSE="public-domain"
 SLOT="0"
+LICENSE="public-domain"
 KEYWORDS="*"
-IUSE="examples"
-
-python_test() {
-	# readelf_tests often fails due to host `readelf` changing output format
-	local t
-	for t in all_unittests examples_test ; do
-		"${PYTHON}" ./test/run_${t}.py || die "Tests fail with ${EPYTHON}"
-	done
-}
-
-python_install_all() {
-	use examples && dodoc -r examples
-	distutils-r1_python_install_all
-}

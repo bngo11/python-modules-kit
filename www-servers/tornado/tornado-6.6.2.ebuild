@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed."
-HOMEPAGE="http://www.tornadoweb.org/ https://pypi.org/project/tornado/"
+HOMEPAGE="http://www.tornadoweb.org/ https://github.com/tornadoweb/tornado https://pypi.org/project/tornado/"
 SRC_URI="https://files.pythonhosted.org/packages/d9/6b/2d39e2981c79955ae24297126a381653932c737d67fb9344759798a1fe50/tornado-6.6.2.tar.gz -> tornado-6.6.2.tar.gz"
 
 DEPEND=""

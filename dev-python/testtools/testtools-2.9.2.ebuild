@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="hatchling"
 inherit distutils-r1
 
 DESCRIPTION="Extensions to the Python standard library unit testing framework"
-HOMEPAGE="None https://pypi.org/project/testtools/"
+HOMEPAGE="https://github.com/testing-cabal/testtools https://pypi.org/project/testtools/"
 SRC_URI="https://files.pythonhosted.org/packages/32/d3/d9b2558fd75080261c1389372c4d61987cf201d701d06481cba0b7a0caf9/testtools-2.9.2.tar.gz -> testtools-2.9.2.tar.gz"
 
 DEPEND="

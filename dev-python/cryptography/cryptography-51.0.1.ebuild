@@ -44,7 +44,7 @@ vcpkg-0.2.15
 inherit cargo distutils-r1
 
 DESCRIPTION="Library providing cryptographic recipes and primitives"
-HOMEPAGE="None https://pypi.org/project/cryptography/"
+HOMEPAGE="https://pypi.org/project/cryptography/"
 SRC_URI="https://crates.io/api/v1/crates/asn1/0.25.1/download -> asn1-0.25.1.crate
 https://crates.io/api/v1/crates/asn1_derive/0.25.1/download -> asn1_derive-0.25.1.crate
 https://crates.io/api/v1/crates/base64/0.23.1/download -> base64-0.23.1.crate

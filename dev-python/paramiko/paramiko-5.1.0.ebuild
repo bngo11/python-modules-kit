@@ -6,7 +6,7 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="SSH2 protocol library"
-HOMEPAGE="None https://pypi.org/project/paramiko/"
+HOMEPAGE="https://github.com/paramiko/paramiko https://pypi.org/project/paramiko/"
 SRC_URI="https://files.pythonhosted.org/packages/76/cb/b1fde76618d84b1acf54d3d03d2b833ba5878afd12b9899346cc080f209d/paramiko-5.1.0.tar.gz -> paramiko-5.1.0.tar.gz"
 
 DEPEND=""

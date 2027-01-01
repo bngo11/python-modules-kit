@@ -2,37 +2,13 @@
 
 EAPI=7
 
-DISTUTILS_USE_PEP517=setuptools
 PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-inherit distutils-r1
+DESCRIPTION="Get the currently executing AST node of a frame, and other information"
+HOMEPAGE="https://github.com/alexmojaki/executing https://pypi.org/project/executing/"
+SRC_URI="https://files.pythonhosted.org/packages/4d/dd/8bc67e7d5ffc1d88aa5af511189dfb76dc4e1e5b808fab186146ef2663e5/executing-2.3.0-py3-none-any.whl -> executing-2.3.0-py3-none-any.whl"
 
-DESCRIPTION="Get information about what a Python frame is currently doing"
-HOMEPAGE="
-	https://github.com/alexmojaki/executing/
-	https://pypi.org/project/executing/
-"
-SRC_URI="https://files.pythonhosted.org/packages/52/92/8a611141e42930c0f194f7504063ab87dfe970cf1a5af28e7703df448734/executing-2.3.0.tar.gz -> executing-2.3.0.tar.gz"
-
-LICENSE="MIT"
 SLOT="0"
+LICENSE="MIT"
 KEYWORDS="*"
-
-# asttokens is optional runtime dep
-BDEPEND="
-	dev-python/setuptools_scm[${PYTHON_USEDEP}]
-	test? (
-		dev-python/asttokens[${PYTHON_USEDEP}]
-		dev-python/littleutils[${PYTHON_USEDEP}]
-	)
-"
-
-distutils_enable_tests pytest
-
-export SETUPTOOLS_SCM_PRETEND_VERSION=${PV}
-
-python_test() {
-	# this test explodes when collected by pytest
-	"${EPYTHON}" tests/test_main.py || die "Tests failed with ${EPYTHON}"
-	epytest tests/test_pytest.py
-}

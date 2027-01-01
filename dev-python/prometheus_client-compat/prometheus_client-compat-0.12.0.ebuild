@@ -6,14 +6,14 @@ PYTHON_COMPAT=( python2_7 )
 inherit distutils-r1
 
 DESCRIPTION="Python client for the Prometheus monitoring system."
-HOMEPAGE="None https://pypi.org/project/prometheus-client/"
+HOMEPAGE="https://github.com/prometheus/client_python https://pypi.org/project/prometheus-client/"
 SRC_URI="https://files.pythonhosted.org/packages/e6/ed/7876a26352b161de50413e4ad037632ac5263b7887a8097de10c414f94f0/prometheus_client-0.12.0.tar.gz -> prometheus_client-0.12.0.tar.gz"
 
 DEPEND=""
 RDEPEND="dev-python/twisted[${PYTHON_USEDEP}]"
 IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="Apache-2.0 BSD-2"
 KEYWORDS="*"
 S="${WORKDIR}/prometheus_client-0.12.0"
 

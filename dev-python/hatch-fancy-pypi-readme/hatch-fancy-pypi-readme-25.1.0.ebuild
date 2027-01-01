@@ -3,19 +3,13 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="hatchling"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Fancy PyPI READMEs with Hatch"
-HOMEPAGE="None https://pypi.org/project/hatch-fancy-pypi-readme/"
-SRC_URI="https://files.pythonhosted.org/packages/f3/0f/aed57c301f339936eb91cb4d8c1e5088a101081854bd3ec18a889df32365/hatch_fancy_pypi_readme-25.1.0.tar.gz -> hatch_fancy_pypi_readme-25.1.0.tar.gz"
+HOMEPAGE="https://pypi.org/project/hatch-fancy-pypi-readme/"
+SRC_URI="https://files.pythonhosted.org/packages/58/b4/ad71e051b34f1935783de37beffee16e343ff2514b204dc515f9e939d4af/hatch_fancy_pypi_readme-25.1.0-py3-none-any.whl -> hatch_fancy_pypi_readme-25.1.0-py3-none-any.whl"
 
-DEPEND=""
-RDEPEND="
-	dev-python/tomli[${PYTHON_USEDEP}]
-	$(python_gen_cond_dep 'dev-python/typing-extensions[${PYTHON_USEDEP}]' python3_7)"
-IUSE=""
+RDEPEND="dev-python/hatchling[${PYTHON_USEDEP}]"
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/hatch_fancy_pypi_readme-25.1.0"

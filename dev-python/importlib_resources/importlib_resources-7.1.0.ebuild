@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="Read resources from Python packages"
-HOMEPAGE="None https://pypi.org/project/importlib-resources/"
+HOMEPAGE="https://github.com/python/importlib_resources https://pypi.org/project/importlib-resources/"
 SRC_URI="https://files.pythonhosted.org/packages/e4/06/b56dfa750b44e86157093bc8fca0ab81dccbf5260510de4eaf1cb69b5b99/importlib_resources-7.1.0.tar.gz -> importlib_resources-7.1.0.tar.gz"
 
 DEPEND="

@@ -3,16 +3,12 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Utility library for gitignore style pattern matching of file paths."
-HOMEPAGE="None https://pypi.org/project/pathspec/"
-SRC_URI="https://files.pythonhosted.org/packages/5a/82/42f767fc1c1143d6fd36efb827202a2d997a375e160a71eb2888a925aac1/pathspec-1.1.1.tar.gz -> pathspec-1.1.1.tar.gz"
+HOMEPAGE="https://pypi.org/project/pathspec/"
+SRC_URI="https://files.pythonhosted.org/packages/f1/d9/7fb5aa316bc299258e68c73ba3bddbc499654a07f151cba08f6153988714/pathspec-1.1.1-py3-none-any.whl -> pathspec-1.1.1-py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="MPL-2.0"
 KEYWORDS="*"
-S="${WORKDIR}/pathspec-1.1.1"

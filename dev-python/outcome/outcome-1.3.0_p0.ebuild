@@ -3,17 +3,13 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Capture the outcome of Python function calls."
 HOMEPAGE="https://github.com/python-trio/outcome https://pypi.org/project/outcome/"
-SRC_URI="https://files.pythonhosted.org/packages/98/df/77698abfac98571e65ffeb0c1fba8ffd692ab8458d617a0eed7d9a8d38f2/outcome-1.3.0.post0.tar.gz -> outcome-1.3.0.post0.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/55/8b/5ab7257531a5d830fc8000c476e63c935488d74609b50f9384a643ec0a62/outcome-1.3.0.post0-py2.py3-none-any.whl -> outcome-1.3.0.post0-py2.py3-none-any.whl"
 
-DEPEND=""
-RDEPEND=">=dev-python/attrs-19.2.0[${PYTHON_USEDEP}]"
-IUSE=""
+RDEPEND="dev-python/attrs[${PYTHON_USEDEP}]"
 SLOT="0"
-LICENSE="|| ( Apache-2.0 MIT )"
+LICENSE="Apache-2.0 MIT"
 KEYWORDS="*"
-S="${WORKDIR}/outcome-1.3.0.post0"

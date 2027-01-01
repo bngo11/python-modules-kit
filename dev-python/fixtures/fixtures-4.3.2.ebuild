@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="hatchling"
 inherit distutils-r1
 
 DESCRIPTION="Fixtures, reusable state for writing clean tests and more."
-HOMEPAGE="None https://pypi.org/project/fixtures/"
+HOMEPAGE="https://github.com/testing-cabal/fixtures https://pypi.org/project/fixtures/"
 SRC_URI="https://files.pythonhosted.org/packages/79/fc/da17efe78bb35b945441170363328ad11d953d69e6273bceb668b1d68c34/fixtures-4.3.2.tar.gz -> fixtures-4.3.2.tar.gz"
 
 DEPEND=""

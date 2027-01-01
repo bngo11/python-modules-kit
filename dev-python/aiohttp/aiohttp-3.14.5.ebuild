@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="Async http client/server framework (asyncio)"
-HOMEPAGE="None https://pypi.org/project/aiohttp/"
+HOMEPAGE="https://github.com/aio-libs/aiohttp https://pypi.org/project/aiohttp/"
 SRC_URI="https://files.pythonhosted.org/packages/6c/4c/bdccd81e9ee225b69c60e7766c9a5b05364f118f4d383713b89a682d772d/aiohttp-3.14.5.tar.gz -> aiohttp-3.14.5.tar.gz"
 
 DEPEND="
@@ -26,7 +26,7 @@ RDEPEND="
 	dev-python/frozenlist[${PYTHON_USEDEP}]"
 IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="Apache-2.0 MIT"
 KEYWORDS="*"
 S="${WORKDIR}/aiohttp-3.14.5"
 

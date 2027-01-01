@@ -2,39 +2,13 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy3 )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-DESCRIPTION="ASN.1 library for Python"
-HOMEPAGE="None https://pypi.org/project/pyasn1/"
-SRC_URI="https://files.pythonhosted.org/packages/88/7e/3c0da41061a2021cac7cd524fd57092adbe5b515e8bf9005702e366802e2/pyasn1-0.6.5.tar.gz -> pyasn1-0.6.5.tar.gz"
+DESCRIPTION="Pure-Python implementation of ASN.1 types and DER/BER/CER codecs (X.208)"
+HOMEPAGE="https://github.com/pyasn1/pyasn1 https://pypi.org/project/pyasn1/"
+SRC_URI="https://files.pythonhosted.org/packages/19/1f/3eefd5c84c35cae44549ce1c7f7e58f7945b34f5a6bce07a135438522073/pyasn1-0.6.5-py3-none-any.whl -> pyasn1-0.6.5-py3-none-any.whl"
 
-DEPEND=""
-RDEPEND="
-	dev-python/setuptools[${PYTHON_USEDEP}]
-	doc? ( dev-python/sphinx[${PYTHON_USEDEP}] )"
-IUSE="doc"
 SLOT="0"
-LICENSE="BSD-2"
+LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/pyasn1-0.6.5"
-
-python_test() {
-	esetup.py test
-}
-
-src_compile() {
-	if use doc; then
-		python_setup
-		esetup.py build_sphinx
-	fi
-	distutils-r1_src_compile
-}
-
-src_install() {
-		local HTML_DOCS
-		use doc && HTML_DOCS=( build/sphinx/html/. )
-
-		distutils-r1_src_install
-}

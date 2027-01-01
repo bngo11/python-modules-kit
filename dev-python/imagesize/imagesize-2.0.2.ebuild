@@ -2,26 +2,13 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy{,3} )
-DISTUTILS_USE_PEP517=setuptools
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-inherit distutils-r1
+DESCRIPTION="Get image size from headers (BMP/PNG/JPEG/JPEG2000/GIF/TIFF/SVG/Netpbm/WebP/AVIF/HEIC/HEIF)"
+HOMEPAGE="https://github.com/shibukawa/imagesize_py https://pypi.org/project/imagesize/"
+SRC_URI="https://files.pythonhosted.org/packages/be/8a/6fb4f94d59d54be96b336705c5612ec887d623e1f2ceeda4bbf1ebb236bd/imagesize-2.0.2-py3-none-any.whl -> imagesize-2.0.2-py3-none-any.whl"
 
-DESCRIPTION="Pure Python module for getting image size from png/jpeg/jpeg2000/gif files"
-HOMEPAGE="https://github.com/shibukawa/imagesize_py"
-SRC_URI="https://files.pythonhosted.org/packages/4e/fb/adf4e1fb668393ecc68a7bc6dda026fc9c398aebe9c9f087ef0b30084dba/imagesize-2.0.2.tar.gz -> imagesize-2.0.2.tar.gz"
-
-LICENSE="MIT"
 SLOT="0"
+LICENSE="MIT"
 KEYWORDS="*"
-IUSE="test"
-
-DEPEND="
-	dev-python/setuptools[${PYTHON_USEDEP}]
-	test? ( dev-python/pytest[${PYTHON_USEDEP}] )
-"
-RDEPEND=""
-
-python_test() {
-	py.test || die "tests failed with ${EPYTHON}"
-}

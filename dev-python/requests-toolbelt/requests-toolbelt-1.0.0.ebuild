@@ -3,19 +3,13 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="A utility belt for advanced users of python-requests"
-HOMEPAGE="https://toolbelt.readthedocs.org/"
-SRC_URI="https://files.pythonhosted.org/packages/f3/61/d7545dafb7ac2230c70d38d31cbfe4cc64f7144dc41f6e4e4b78ecd9f5bb/requests-toolbelt-1.0.0.tar.gz -> requests-toolbelt-1.0.0.tar.gz"
+HOMEPAGE="https://toolbelt.readthedocs.io/ https://github.com/requests/toolbelt https://pypi.org/project/requests-toolbelt/"
+SRC_URI="https://files.pythonhosted.org/packages/3f/51/d4db610ef29373b879047326cbf6fa98b6c1969d6f6dc423279de2b1be2c/requests_toolbelt-1.0.0-py2.py3-none-any.whl -> requests_toolbelt-1.0.0-py2.py3-none-any.whl"
 
-DEPEND=""
 RDEPEND="dev-python/requests[${PYTHON_USEDEP}]"
-IUSE=""
 SLOT="0"
 LICENSE="Apache-2.0"
 KEYWORDS="*"
-S="${WORKDIR}/requests-toolbelt-1.0.0"
-
-DOCS=( AUTHORS.rst HISTORY.rst README.rst )

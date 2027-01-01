@@ -6,7 +6,7 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="Better dates and times for Python"
-HOMEPAGE="None https://pypi.org/project/arrow/"
+HOMEPAGE="https://github.com/arrow-py/arrow https://pypi.org/project/arrow/"
 SRC_URI="https://files.pythonhosted.org/packages/b9/33/032cdc44182491aa708d06a68b62434140d8c50820a087fac7af37703357/arrow-1.4.0.tar.gz -> arrow-1.4.0.tar.gz"
 
 DEPEND=""

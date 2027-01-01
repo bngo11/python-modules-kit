@@ -6,13 +6,13 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="Protobuf code generator for gRPC"
-HOMEPAGE="None https://pypi.org/project/grpcio-tools/"
+HOMEPAGE="https://grpc.io https://pypi.org/project/grpcio-tools/"
 SRC_URI="https://files.pythonhosted.org/packages/dc/16/183447d7e2155641c41a22dab58dbe5fed5d593ae0a4e60059376a47193d/grpcio_tools-1.86.1.tar.gz -> grpcio_tools-1.86.1.tar.gz"
 
 DEPEND="
 	=dev-libs/protobuf-3*"
 IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="Apache-2.0"
 KEYWORDS="*"
 S="${WORKDIR}/grpcio_tools-1.86.1"

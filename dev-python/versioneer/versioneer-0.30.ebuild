@@ -2,42 +2,13 @@
 
 EAPI=7
 
-DISTUTILS_USE_PEP517=setuptools
-PYTHON_COMPAT=( python3+ pypy3 )
-
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="Easy VCS-based management of project version strings"
-HOMEPAGE="
-	https://pypi.org/project/versioneer/
-	https://github.com/python-versioneer/python-versioneer/
-"
-SRC_URI="https://files.pythonhosted.org/packages/72/74/a699f62f1d63d47e375987205bd63f02524b06447337d7443ff9cbeeff5e/versioneer-0.30.tar.gz -> versioneer-0.30.tar.gz"
+HOMEPAGE="https://github.com/python-versioneer/python-versioneer https://pypi.org/project/versioneer/"
+SRC_URI="https://files.pythonhosted.org/packages/be/37/7563b065fc1d092fa3bd9e0adc86c35f8430262289878f5864b1889dd8e9/versioneer-0.30-py3-none-any.whl -> versioneer-0.30-py3-none-any.whl"
 
 SLOT="0"
-LICENSE="Unlicense"
+LICENSE=""
 KEYWORDS="*"
-IUSE="test"
-RESTRICT="!test? ( test )"
-
-RDEPEND="
-	dev-python/tomli[${PYTHON_USEDEP}]
-"
-BDEPEND="
-	test? (
-		dev-python/build[${PYTHON_USEDEP}]
-		dev-python/packaging[${PYTHON_USEDEP}]
-		dev-vcs/git
-		!!dev-python/nose[${PYTHON_USEDEP}]
-	)
-"
-
-python_test() {
-	esetup.py make_versioneer
-
-	git config --global user.email "you@example.com" || die
-	git config --global user.name "Your Name" || die
-	git config --global init.defaultBranch whatever || die
-
-	"${EPYTHON}" test/git/test_git.py -v || die
-}

@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="A network address manipulation library for Python"
-HOMEPAGE="None https://pypi.org/project/netaddr/"
+HOMEPAGE="https://github.com/netaddr/netaddr/ https://pypi.org/project/netaddr/"
 SRC_URI="https://files.pythonhosted.org/packages/54/90/188b2a69654f27b221fba92fda7217778208532c962509e959a9cee5229d/netaddr-1.3.0.tar.gz -> netaddr-1.3.0.tar.gz"
 
 DEPEND=""

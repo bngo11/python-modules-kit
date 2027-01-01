@@ -3,20 +3,15 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="A simple, correct Python build frontend"
-HOMEPAGE="None https://pypi.org/project/build/"
-SRC_URI="https://files.pythonhosted.org/packages/bd/67/4898a44ea4f3f8e213b0954ec0aa0a16971d62a6212d6ea3931e97115b99/build-1.6.1.tar.gz -> build-1.6.1.tar.gz"
+HOMEPAGE="https://pypi.org/project/build/"
+SRC_URI="https://files.pythonhosted.org/packages/ad/9b/9fb3585dabcd73a1b2a6267f63f62649347c9e6d072c9fde365b105abb2c/build-1.6.1-py3-none-any.whl -> build-1.6.1-py3-none-any.whl"
 
-DEPEND=""
 RDEPEND="
-	>=dev-python/packaging-19.0[${PYTHON_USEDEP}]
-	>=dev-python/gpep517-23[${PYTHON_USEDEP}]
-	>=dev-python/tomli-1.0.0[${PYTHON_USEDEP}]"
-IUSE=""
+	dev-python/packaging[${PYTHON_USEDEP}]
+	dev-python/pyproject-hooks[${PYTHON_USEDEP}]"
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/build-1.6.1"

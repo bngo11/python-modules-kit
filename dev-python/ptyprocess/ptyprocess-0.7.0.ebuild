@@ -3,19 +3,12 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Run a subprocess in a pseudo terminal"
 HOMEPAGE="https://github.com/pexpect/ptyprocess https://pypi.org/project/ptyprocess/"
-SRC_URI="https://files.pythonhosted.org/packages/20/e5/16ff212c1e452235a90aeb09066144d0c5a6a8c0834397e03f5224495c4e/ptyprocess-0.7.0.tar.gz -> ptyprocess-0.7.0.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/22/a6/858897256d0deac81a172289110f31629fc4cee19b6f01283303e18c8db3/ptyprocess-0.7.0-py2.py3-none-any.whl -> ptyprocess-0.7.0-py2.py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="ISC"
 KEYWORDS="*"
-PATCHES=(
-	"$FILESDIR"/ptyprocess-0.7.0-flit-core-4.patch
-)
-S="${WORKDIR}/ptyprocess-0.7.0"

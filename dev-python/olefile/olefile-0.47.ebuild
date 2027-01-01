@@ -3,19 +3,12 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+inherit python-wheel
 
-DESCRIPTION="Python package to parse, read and write Microsoft OLE2 files"
-HOMEPAGE="https://www.decalage.info/olefile/
-https://github.com/decalage2/olefile/
-https://pypi.org/project/olefile/
-"
-SRC_URI="https://files.pythonhosted.org/packages/69/1b/077b508e3e500e1629d366249c3ccb32f95e50258b231705c09e3c7a4366/olefile-0.47.zip -> olefile-0.47.zip"
+DESCRIPTION="Python package to parse, read and write Microsoft OLE2 files (Structured Storage or Compound Document, Microsoft Office)"
+HOMEPAGE="https://www.decalage.info/python/olefileio https://pypi.org/project/olefile/"
+SRC_URI="https://files.pythonhosted.org/packages/17/d3/b64c356a907242d719fc668b71befd73324e47ab46c8ebbbede252c154b2/olefile-0.47-py2.py3-none-any.whl -> olefile-0.47-py2.py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
-LICENSE="BSD-2"
+LICENSE="BSD"
 KEYWORDS="*"
-S="${WORKDIR}/olefile-0.47"

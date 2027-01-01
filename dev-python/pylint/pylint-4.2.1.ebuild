@@ -6,7 +6,7 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="Python code static checker"
-HOMEPAGE="None https://pypi.org/project/pylint/"
+HOMEPAGE="https://pypi.org/project/pylint/"
 SRC_URI="https://files.pythonhosted.org/packages/a4/9c/9514cdeb4390fc6b7a681117a6bf31b8ea45b6fe5a44c99d5c46e72dc9ee/pylint-4.2.1.tar.gz -> pylint-4.2.1.tar.gz"
 
 DEPEND=""

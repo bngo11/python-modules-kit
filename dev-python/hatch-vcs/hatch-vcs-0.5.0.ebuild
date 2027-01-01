@@ -3,17 +3,15 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="hatchling"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Hatch plugin for versioning with your preferred VCS"
-HOMEPAGE="None https://pypi.org/project/hatch-vcs/"
-SRC_URI="https://files.pythonhosted.org/packages/6b/b0/4cc743d38adbee9d57d786fa496ed1daadb17e48589b6da8fa55717a0746/hatch_vcs-0.5.0.tar.gz -> hatch_vcs-0.5.0.tar.gz"
+HOMEPAGE="https://github.com/ofek/hatch-vcs https://pypi.org/project/hatch-vcs/"
+SRC_URI="https://files.pythonhosted.org/packages/5f/48/1f85cee4b7b4f40b9b814b1febbc661bda6ced9649e410a0b74f6e415dd0/hatch_vcs-0.5.0-py3-none-any.whl -> hatch_vcs-0.5.0-py3-none-any.whl"
 
-DEPEND=""
-RDEPEND="dev-python/setuptools_scm[${PYTHON_USEDEP}]"
-IUSE=""
+RDEPEND="
+	dev-python/hatchling[${PYTHON_USEDEP}]
+	dev-python/setuptools-scm[${PYTHON_USEDEP}]"
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/hatch_vcs-0.5.0"

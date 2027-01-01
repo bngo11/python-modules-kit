@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="MWParserFromHell is a parser for MediaWiki wikicode"
-HOMEPAGE="None https://pypi.org/project/mwparserfromhell/"
+HOMEPAGE="https://github.com/earwig/mwparserfromhell https://pypi.org/project/mwparserfromhell/"
 SRC_URI="https://files.pythonhosted.org/packages/3e/84/dfdd4ef77d40c0abf3ad9b45cc6298ff5ce086edecb950255821cd20c917/mwparserfromhell-0.7.3.tar.gz -> mwparserfromhell-0.7.3.tar.gz"
 
 DEPEND=""

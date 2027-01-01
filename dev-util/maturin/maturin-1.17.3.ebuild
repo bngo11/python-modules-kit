@@ -428,7 +428,7 @@ zstd-sys-2.2.0+zstd.1.6.0
 inherit cargo distutils-r1
 
 DESCRIPTION="Build and publish crates with pyo3, cffi and uniffi bindings as well as rust binaries as python packages"
-HOMEPAGE="None https://pypi.org/project/maturin/"
+HOMEPAGE="https://pypi.org/project/maturin/"
 SRC_URI="https://crates.io/api/v1/crates/adler2/2.0.1/download -> adler2-2.0.1.crate
 https://crates.io/api/v1/crates/aho-corasick/1.1.5/download -> aho-corasick-1.1.5.crate
 https://crates.io/api/v1/crates/allocator-api2/0.2.22/download -> allocator-api2-0.2.22.crate
@@ -856,6 +856,6 @@ DEPEND="
 RDEPEND="dev-python/tomli[${PYTHON_USEDEP}]"
 IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="Apache-2.0 MIT"
 KEYWORDS="*"
 S="${WORKDIR}/maturin-1.17.3"

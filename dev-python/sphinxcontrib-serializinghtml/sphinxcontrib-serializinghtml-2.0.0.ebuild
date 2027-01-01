@@ -2,17 +2,13 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="sphinxcontrib-serializinghtml is a sphinx extension which outputs 'serialized' HTML files (json and pickle)"
-HOMEPAGE="None https://pypi.org/project/sphinxcontrib-serializinghtml/"
-SRC_URI="https://files.pythonhosted.org/packages/3b/44/6716b257b0aa6bfd51a1b31665d1c205fb12cb5ad56de752dfa15657de2f/sphinxcontrib_serializinghtml-2.0.0.tar.gz -> sphinxcontrib_serializinghtml-2.0.0.tar.gz"
+HOMEPAGE="https://www.sphinx-doc.org/ https://pypi.org/project/sphinxcontrib-serializinghtml/"
+SRC_URI="https://files.pythonhosted.org/packages/52/a7/d2782e4e3f77c8450f727ba74a8f12756d5ba823d81b941f1b04da9d033a/sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl -> sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
-S="${WORKDIR}/sphinxcontrib_serializinghtml-2.0.0"

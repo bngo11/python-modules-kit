@@ -2,19 +2,13 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy3 )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="Useful decorators and context managers"
-HOMEPAGE="None https://pypi.org/project/jaraco.context/"
-SRC_URI="https://files.pythonhosted.org/packages/af/50/4763cd07e722bb6285316d390a164bc7e479db9d90daa769f22578f698b4/jaraco_context-6.1.2.tar.gz -> jaraco_context-6.1.2.tar.gz"
+HOMEPAGE="https://github.com/jaraco/jaraco.context https://pypi.org/project/jaraco.context/"
+SRC_URI="https://files.pythonhosted.org/packages/f2/58/bc8954bda5fcda97bd7c19be11b85f91973d67a706ed4a3aec33e7de22db/jaraco_context-6.1.2-py3-none-any.whl -> jaraco_context-6.1.2-py3-none-any.whl"
 
-DEPEND="dev-python/backports-tarfile[${PYTHON_USEDEP}]"
-IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/jaraco_context-6.1.2"
-
-distutils_enable_tests pytest

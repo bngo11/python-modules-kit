@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="poetry"
 inherit distutils-r1
 
 DESCRIPTION="Pure-Python RSA implementation"
-HOMEPAGE="None https://pypi.org/project/rsa/"
+HOMEPAGE="https://stuvel.eu/rsa https://pypi.org/project/rsa/"
 SRC_URI="https://files.pythonhosted.org/packages/da/8a/22b7beea3ee0d44b1916c0c1cb0ee3af23b700b6da9f04991899d0c555d4/rsa-4.9.1.tar.gz -> rsa-4.9.1.tar.gz"
 
 DEPEND=""

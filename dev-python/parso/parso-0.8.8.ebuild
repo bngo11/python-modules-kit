@@ -2,29 +2,13 @@
 
 EAPI=7
 
-DISTUTILS_USE_PEP517=setuptools
-PYTHON_COMPAT=( python3+ pypy3 )
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-inherit distutils-r1
+DESCRIPTION="A Python Parser"
+HOMEPAGE="https://github.com/davidhalter/parso https://pypi.org/project/parso/"
+SRC_URI="https://files.pythonhosted.org/packages/3f/fc/0a927d03596f10033d4c46170e06428475e2c805dcd374c1ddb605c561cf/parso-0.8.8-py2.py3-none-any.whl -> parso-0.8.8-py2.py3-none-any.whl"
 
-DESCRIPTION="A python parser that supports error recovery and round-trip parsing"
-HOMEPAGE="
-	https://github.com/davidhalter/parso/
-	https://pypi.org/project/parso/
-"
-SRC_URI="https://files.pythonhosted.org/packages/ff/1d/073adceefd3968825e8523143076c24a21046414d0079b830ae5474eb7cb/parso-0.8.8.tar.gz -> parso-0.8.8.tar.gz"
-
-LICENSE="MIT"
 SLOT="0"
+LICENSE="MIT"
 KEYWORDS="*"
-
-distutils_enable_sphinx docs
-distutils_enable_tests pytest
-
-EPYTEST_DESELECT=(
-	# py3.10 changed exception messages
-	test/test_python_errors.py::test_python_exception_matches
-	# With python3.11 this additional file is run by pytest,
-	# but it is not actually a test and thus fails
-	parso/python/token.py::parso.python.token.PythonTokenTypes
-)

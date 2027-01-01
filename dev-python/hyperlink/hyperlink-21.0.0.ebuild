@@ -2,30 +2,13 @@
 
 EAPI=7
 
-DISTUTILS_USE_PEP517=setuptools
-PYTHON_COMPAT=( python3+ pypy3 )
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-inherit distutils-r1
+DESCRIPTION="A featureful, immutable, and correct URL for Python."
+HOMEPAGE="https://github.com/python-hyper/hyperlink https://pypi.org/project/hyperlink/"
+SRC_URI="https://files.pythonhosted.org/packages/6e/aa/8caf6a0a3e62863cbb9dab27135660acba46903b703e224f14f447e57934/hyperlink-21.0.0-py2.py3-none-any.whl -> hyperlink-21.0.0-py2.py3-none-any.whl"
 
-DESCRIPTION="A featureful, correct URL for Python"
-HOMEPAGE="
-	https://github.com/python-hyper/hyperlink/
-	https://pypi.org/project/hyperlink/
-"
-SRC_URI="https://files.pythonhosted.org/packages/3a/51/1947bd81d75af87e3bb9e34593a4cf118115a8feb451ce7a69044ef1412e/hyperlink-21.0.0.tar.gz -> hyperlink-21.0.0.tar.gz"
-
-LICENSE="BSD MIT"
 SLOT="0"
+LICENSE="MIT"
 KEYWORDS="*"
-
-RDEPEND="
-	dev-python/idna[${PYTHON_USEDEP}]
-"
-
-distutils_enable_tests pytest
-
-python_test() {
-	# suppresses hypothesis health checks
-	local -x CI=1
-	epytest
-}

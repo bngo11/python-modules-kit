@@ -3,16 +3,12 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Pure-Python HPACK header encoding"
-HOMEPAGE="None https://pypi.org/project/hpack/"
-SRC_URI="https://files.pythonhosted.org/packages/26/5b/fcabf6028144a8723726318b07a32c2f3314acdff6265743cf08a344b18e/hpack-4.2.0.tar.gz -> hpack-4.2.0.tar.gz"
+HOMEPAGE="https://github.com/python-hyper/hpack/ https://pypi.org/project/hpack/"
+SRC_URI="https://files.pythonhosted.org/packages/71/b4/4a9fcfb2aef6ba44d9073ecd301443aa00b3dac95de5619f2a7de7ec8a91/hpack-4.2.0-py3-none-any.whl -> hpack-4.2.0-py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/hpack-4.2.0"

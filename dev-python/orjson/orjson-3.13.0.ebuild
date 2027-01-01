@@ -32,7 +32,7 @@ zmij-1.0.23
 inherit cargo distutils-r1
 
 DESCRIPTION="Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy"
-HOMEPAGE="None https://pypi.org/project/orjson/"
+HOMEPAGE="https://pypi.org/project/orjson/"
 SRC_URI="https://crates.io/api/v1/crates/associative-cache/3.0.1/download -> associative-cache-3.0.1.crate
 https://crates.io/api/v1/crates/bytecount/0.6.9/download -> bytecount-0.6.9.crate
 https://crates.io/api/v1/crates/cc/1.6.0/download -> cc-1.6.0.crate
@@ -69,7 +69,7 @@ BDEPEND="
 	)"
 IUSE=""
 SLOT="0"
-LICENSE="Apache-2.0 MIT"
+LICENSE="Apache-2.0 MIT MPL-2.0"
 KEYWORDS="*"
 S="${WORKDIR}/orjson-3.13.0"
 

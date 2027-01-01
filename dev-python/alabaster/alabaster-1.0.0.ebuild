@@ -2,18 +2,13 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="A light, configurable Sphinx theme"
-HOMEPAGE="None https://pypi.org/project/alabaster/"
-SRC_URI="https://files.pythonhosted.org/packages/a6/f8/d9c74d0daf3f742840fd818d69cfae176fa332022fd44e3469487d5a9420/alabaster-1.0.0.tar.gz -> alabaster-1.0.0.tar.gz"
+HOMEPAGE="https://alabaster.readthedocs.io/ https://pypi.org/project/alabaster/"
+SRC_URI="https://files.pythonhosted.org/packages/7e/b3/6b4067be973ae96ba0d615946e314c5ae35f9f993eca561b356540bb0c2b/alabaster-1.0.0-py3-none-any.whl -> alabaster-1.0.0-py3-none-any.whl"
 
-DEPEND=""
-RDEPEND="python_targets_python2_7? ( dev-python/alabaster-compat )"
-IUSE="python_targets_python2_7"
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
-S="${WORKDIR}/alabaster-1.0.0"

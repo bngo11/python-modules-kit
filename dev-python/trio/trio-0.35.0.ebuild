@@ -3,24 +3,18 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="A friendly Python library for async concurrency and I/O"
-HOMEPAGE="None https://pypi.org/project/trio/"
-SRC_URI="https://files.pythonhosted.org/packages/9c/e2/1db4e79abb730bbf048c1024a622b0e1e895f5b0e18c59f3f6b3e4b296ef/trio-0.35.0.tar.gz -> trio-0.35.0.tar.gz"
+HOMEPAGE="https://github.com/python-trio/trio https://pypi.org/project/trio/"
+SRC_URI="https://files.pythonhosted.org/packages/0a/c6/77f116686de6b1bb4159ef70d476ef75576ad7819d4eeb783f6efb40f380/trio-0.35.0-py3-none-any.whl -> trio-0.35.0-py3-none-any.whl"
 
-DEPEND=""
 RDEPEND="
-	>=dev-python/attrs-20.1.0[${PYTHON_USEDEP}]
-	dev-python/sortedcontainers[${PYTHON_USEDEP}]
-	>=dev-python/async-generator-1.9[${PYTHON_USEDEP}]
+	dev-python/attrs[${PYTHON_USEDEP}]
 	dev-python/idna[${PYTHON_USEDEP}]
 	dev-python/outcome[${PYTHON_USEDEP}]
 	dev-python/sniffio[${PYTHON_USEDEP}]
-	dev-python/exceptiongroup[${PYTHON_USEDEP}]"
-IUSE=""
+	dev-python/sortedcontainers[${PYTHON_USEDEP}]"
 SLOT="0"
-LICENSE="|| ( Apache-2.0 MIT )"
+LICENSE="Apache-2.0 MIT"
 KEYWORDS="*"
-S="${WORKDIR}/trio-0.35.0"

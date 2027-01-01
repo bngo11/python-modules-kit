@@ -3,27 +3,18 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="Python parser for the CommonMark Markdown spec"
 HOMEPAGE="https://github.com/rtfd/commonmark.py https://pypi.org/project/commonmark/"
-SRC_URI="https://files.pythonhosted.org/packages/3e/e4/0800832e530c88a8f80cb9e486879ea74257062dfe03a38c1ad535c2860e/commonmark-0.9.2.tar.gz -> commonmark-0.9.2.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/a0/5f/8258106ce24cfcb92134de904905a3118574a8b205c2a135301751797ec3/commonmark-0.9.2-py2.py3-none-any.whl -> commonmark-0.9.2-py2.py3-none-any.whl"
 
-DEPEND="dev-python/setuptools[${PYTHON_USEDEP}]"
-IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
-S="${WORKDIR}/commonmark-0.9.2"
 
-src_prepare() {
-	default
-	# Fix file collision with app-text/cmark, see bug #627034
-	sed -i -e "s:'cmark\( = commonmark.cmark\:main'\):'cmark.py\1:" setup.py || die
-}
 
-pkg_postinst() {
-				ewarn "/usr/bin/cmark has been renamed to /usr/bin/cmark.py due file"
-				ewarn "collision with app-text/cmark (see bug #627034)"
+python_install_post() {
+	# Fix file collision with app-text/cmark (Gentoo bug #627034)
+	mv "${D}$(python_get_scriptdir)/cmark" "${D}$(python_get_scriptdir)/cmark.py" || die
 }

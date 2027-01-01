@@ -13,6 +13,6 @@ SRC_URI="https://files.pythonhosted.org/packages/56/e4/879ef1dbd6ddea1c77c0078cd
 DEPEND=""
 IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="GPL-3"
 KEYWORDS="*"
 S="${WORKDIR}/strict-rfc3339-0.7"

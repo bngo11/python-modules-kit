@@ -2,33 +2,18 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ pypy{,3} )
-DISTUTILS_USE_PEP517="setuptools"
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
-DESCRIPTION="HTTP library for human beings"
-HOMEPAGE="https://requests.readthedocs.io/en/master/"
-SRC_URI="https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz -> requests-2.34.2.tar.gz"
+DESCRIPTION="Python HTTP for Humans."
+HOMEPAGE="https://github.com/psf/requests https://pypi.org/project/requests/"
+SRC_URI="https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl -> requests-2.34.2-py3-none-any.whl"
 
-DEPEND=""
 RDEPEND="
-	python_targets_python2_7? ( dev-python/requests-compat )
-	>=dev-python/certifi-2017.4.17[${PYTHON_USEDEP}]
-	dev-python/chardet[${PYTHON_USEDEP}]
+	dev-python/certifi[${PYTHON_USEDEP}]
+	dev-python/charset-normalizer[${PYTHON_USEDEP}]
 	dev-python/idna[${PYTHON_USEDEP}]
-	dev-python/urllib3[${PYTHON_USEDEP}]
-	$(python_gen_cond_dep 'dev-python/charset_normalizer[${PYTHON_USEDEP}]' -3)
-	socks5? ( >=dev-python/PySocks-1.5.6[${PYTHON_USEDEP}] )
-	ssl? ( >=dev-python/cryptography-1.3.4[${PYTHON_USEDEP}] >=dev-python/pyopenssl-0.14[${PYTHON_USEDEP}] )"
-IUSE="+ssl python_targets_python2_7 socks5"
+	dev-python/urllib3[${PYTHON_USEDEP}]"
 SLOT="0"
 LICENSE="Apache-2.0"
 KEYWORDS="*"
-S="${WORKDIR}/requests-2.34.2"
-
-# FL-7939, FL-10662: relax deps for idna, charset_normalizer: requests sets "cautionary upper masks" which can break:
-src_prepare() {
-	sed -i -e 's/idna.*/idna/' -e 's/charset_normalizer.*/charset_normalizer/' setup.cfg || die
-	sed -i -e 's/"idna.*$/"idna",/' -e 's/"charset_normalizer.*$/"charset_normalizer",/' setup.py || die
-	distutils-r1_src_prepare
-}

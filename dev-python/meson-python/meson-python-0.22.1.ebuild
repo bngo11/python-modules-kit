@@ -3,21 +3,16 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-DISTUTILS_USE_PEP517="standalone"
-inherit distutils-r1
+inherit python-wheel
 
 DESCRIPTION="The Python build backend for Meson projects"
-HOMEPAGE="None https://pypi.org/project/meson-python/"
-SRC_URI="https://files.pythonhosted.org/packages/b4/40/343ae23722d5d66a7b94b752d1b194202640995296379333b274b1860871/meson_python-0.22.1.tar.gz -> meson_python-0.22.1.tar.gz"
+HOMEPAGE="https://pypi.org/project/meson-python/"
+SRC_URI="https://files.pythonhosted.org/packages/96/62/0c1cf20fe158b0e623e78acbf5fb6de5f1410a408f65f727e4090497627b/meson_python-0.22.1-py3-none-any.whl -> meson_python-0.22.1-py3-none-any.whl"
 
-DEPEND=""
 RDEPEND="
-	dev-util/patchelf
-	dev-util/meson
+	dev-python/packaging[${PYTHON_USEDEP}]
 	dev-python/pyproject-metadata[${PYTHON_USEDEP}]
-	dev-python/tomli[${PYTHON_USEDEP}]"
-IUSE=""
+	dev-util/meson[${PYTHON_USEDEP}]"
 SLOT="0"
-LICENSE=""
+LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/meson_python-0.22.1"
