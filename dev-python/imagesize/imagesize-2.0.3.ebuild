@@ -9,7 +9,7 @@ inherit distutils-r1
 
 DESCRIPTION="Pure Python module for getting image size from png/jpeg/jpeg2000/gif files"
 HOMEPAGE="https://github.com/shibukawa/imagesize_py"
-SRC_URI="https://files.pythonhosted.org/packages/4e/fb/adf4e1fb668393ecc68a7bc6dda026fc9c398aebe9c9f087ef0b30084dba/imagesize-2.0.2.tar.gz -> imagesize-2.0.2.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/c0/a8/2c59155d7fc553f74977091f0ee0a1f0263d5757d9df958cdbef3fd6d55b/imagesize-2.0.3.tar.gz -> imagesize-2.0.3.tar.gz"
 
 LICENSE="MIT"
 SLOT="0"
