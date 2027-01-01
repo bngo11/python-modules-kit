@@ -3,15 +3,22 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="hatchling"
+inherit distutils-r1
 
 DESCRIPTION="A minimal low-level HTTP client."
 HOMEPAGE="https://www.encode.io/httpcore/ https://pypi.org/project/httpcore/"
-SRC_URI="https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl -> httpcore-1.0.9-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/06/94/82699a10bca87a5556c9c59b5963f2d039dbd239f25bc2a63907a05a14cb/httpcore-1.0.9.tar.gz -> httpcore-1.0.9.tar.gz"
 
+DEPEND=""
 RDEPEND="
+	dev-python/h11[${PYTHON_USEDEP}]
+	dev-python/sniffio[${PYTHON_USEDEP}]
+	dev-python/anyio[${PYTHON_USEDEP}]
 	dev-python/certifi[${PYTHON_USEDEP}]
-	dev-python/h11[${PYTHON_USEDEP}]"
+	dev-python/h2[${PYTHON_USEDEP}]"
+IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
+S="${WORKDIR}/httpcore-1.0.9"

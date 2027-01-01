@@ -2,13 +2,31 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517=setuptools
+PYTHON_COMPAT=( python3+ pypy3 )
 
-DESCRIPTION="Simple yet flexible natural sorting in Python."
-HOMEPAGE="https://github.com/SethMMorton/natsort https://pypi.org/project/natsort/"
-SRC_URI="https://files.pythonhosted.org/packages/ef/82/7a9d0550484a62c6da82858ee9419f3dd1ccc9aa1c26a1e43da3ecd20b0d/natsort-8.4.0-py3-none-any.whl -> natsort-8.4.0-py3-none-any.whl"
+inherit distutils-r1 optfeature
 
-SLOT="0"
+DESCRIPTION="Natural sorting for Python"
+HOMEPAGE="
+	https://github.com/SethMMorton/natsort/
+	https://pypi.org/project/natsort/
+"
+SRC_URI="https://files.pythonhosted.org/packages/e2/a9/a0c57aee75f77794adaf35322f8b6404cbd0f89ad45c87197a937764b7d0/natsort-8.4.0.tar.gz -> natsort-8.4.0.tar.gz"
+
 LICENSE="MIT"
+SLOT="0"
 KEYWORDS="*"
+
+BDEPEND="
+	test? (
+		dev-python/hypothesis[${PYTHON_USEDEP}]
+		dev-python/pytest-mock[${PYTHON_USEDEP}]
+	)
+"
+
+distutils_enable_tests pytest
+
+pkg_postinst() {
+	optfeature "sorting results that match most file browsers" "dev-python/pyicu"
+}

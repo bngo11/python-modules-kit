@@ -2,13 +2,30 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+PYTHON_COMPAT=( python3+ pypy{,3} )
+PYTHON_REQ_USE="xml(+)"
+DISTUTILS_USE_PEP517=setuptools
 
-DESCRIPTION="XML bomb protection for Python stdlib modules"
-HOMEPAGE="https://github.com/tiran/defusedxml https://pypi.org/project/defusedxml/"
-SRC_URI="https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl -> defusedxml-0.7.1-py2.py3-none-any.whl"
+inherit distutils-r1
 
+DESCRIPTION="XML bomb protection for Python stdlib modules, an xml serialiser"
+HOMEPAGE="https://pypi.org/project/defusedxml/ https://github.com/tiran/defusedxml"
+SRC_URI="https://files.pythonhosted.org/packages/0f/d5/c66da9b79e5bdb124974bfe172b4daf3c984ebd9c2a06e2b8a4dc7331c72/defusedxml-0.7.1.tar.gz -> defusedxml-0.7.1.tar.gz"
+
+LICENSE="PSFL"
 SLOT="0"
-LICENSE="PSF-2"
 KEYWORDS="*"
+IUSE="examples"
+
+distutils_enable_tests setup.py
+
+src_prepare() {
+	default
+
+	mv other examples || die
+}
+
+python_install_all() {
+	use examples && dodoc -r examples/
+	distutils-r1_python_install_all
+}

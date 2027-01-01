@@ -3,12 +3,17 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="setuptools"
+inherit distutils-r1
 
-DESCRIPTION="Config file reading, writing and validation."
-HOMEPAGE="https://github.com/DiffSK/configobj https://pypi.org/project/configobj/"
-SRC_URI="https://files.pythonhosted.org/packages/a6/c4/0679472c60052c27efa612b4cd3ddd2a23e885dcdc73461781d2c802d39e/configobj-5.0.9-py2.py3-none-any.whl -> configobj-5.0.9-py2.py3-none-any.whl"
+DESCRIPTION="Simple config file reader and writer"
+HOMEPAGE="http://www.voidspace.org.uk/python/configobj.html https://pypi.org/project/configobj/"
+SRC_URI="https://files.pythonhosted.org/packages/f5/c4/c7f9e41bc2e5f8eeae4a08a01c91b2aea3dfab40a3e14b25e87e7db8d501/configobj-5.0.9.tar.gz -> configobj-5.0.9.tar.gz"
 
+DEPEND=""
+RDEPEND="dev-python/six[${PYTHON_USEDEP}]"
+IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
+S="${WORKDIR}/configobj-5.0.9"

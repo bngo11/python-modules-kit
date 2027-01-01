@@ -2,14 +2,26 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517=setuptools
+PYTHON_COMPAT=( python3+ pypy3 )
 
-DESCRIPTION="Jalali datetime binding for python"
-HOMEPAGE="https://github.com/slashmili/python-jalali https://pypi.org/project/jdatetime/"
-SRC_URI="https://files.pythonhosted.org/packages/16/d0/29b91d668cdcb5fa823508c488f5e5d180e8561914090b670cbde3428535/jdatetime-6.1.1-py3-none-any.whl -> jdatetime-6.1.1-py3-none-any.whl"
+inherit distutils-r1
 
-RDEPEND="dev-python/jalali-core[${PYTHON_USEDEP}]"
+DESCRIPTION="Jalali implementation of Python's datetime module"
+HOMEPAGE="https://github.com/slashmili/python-jalali"
+SRC_URI="https://files.pythonhosted.org/packages/f6/6d/5de9a677b405b279414fca3472daa381d51fa1e5a5e47a64d92b22eaae27/jdatetime-6.1.1.tar.gz -> jdatetime-6.1.1.tar.gz"
+
+LICENSE="PYTHON"
 SLOT="0"
-LICENSE="PSF-2"
 KEYWORDS="*"
+
+BDEPEND="test? ( dev-python/greenlet[${PYTHON_USEDEP}] )"
+
+DOCS=( README )
+
+distutils_enable_tests pytest
+
+EPYTEST_DESELECT=(
+	# unsupported locale setting
+	tests/test_jdatetime.py::TestJDateTime::test_with_fa_locale
+)

@@ -2,13 +2,17 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+PYTHON_COMPAT=( python3+ pypy )
+DISTUTILS_USE_PEP517="flit"
+inherit distutils-r1
 
 DESCRIPTION="sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents"
 HOMEPAGE="https://www.sphinx-doc.org/ https://pypi.org/project/sphinxcontrib-qthelp/"
-SRC_URI="https://files.pythonhosted.org/packages/27/83/859ecdd180cacc13b1f7e857abf8582a64552ea7a061057a6c716e790fce/sphinxcontrib_qthelp-2.0.0-py3-none-any.whl -> sphinxcontrib_qthelp-2.0.0-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/68/bc/9104308fc285eb3e0b31b67688235db556cd5b0ef31d96f30e45f2e51cae/sphinxcontrib_qthelp-2.0.0.tar.gz -> sphinxcontrib_qthelp-2.0.0.tar.gz"
 
+DEPEND=""
+IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
+S="${WORKDIR}/sphinxcontrib_qthelp-2.0.0"

@@ -2,18 +2,48 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517=setuptools
+PYTHON_COMPAT=( python3+ pypy3 )
+
+inherit distutils-r1 optfeature
 
 DESCRIPTION="Date parsing library designed to parse dates from HTML pages"
-HOMEPAGE="https://github.com/scrapinghub/dateparser https://pypi.org/project/dateparser/"
-SRC_URI="https://files.pythonhosted.org/packages/81/f0/1efe5925fb65ba58628656ae19bea27764f6e6817ecbc756c98746fce8e1/dateparser-1.5.1-py3-none-any.whl -> dateparser-1.5.1-py3-none-any.whl"
+HOMEPAGE="https://github.com/scrapinghub/dateparser"
+SRC_URI="https://files.pythonhosted.org/packages/89/d9/d15e289b14dd41758bcc89ad41cab96647ed221e7d4fa8b0dc27bf089740/dateparser-1.5.1.tar.gz -> dateparser-1.5.1.tar.gz"
 
-RDEPEND="
+LICENSE="BSD-4"
+SLOT="0"
+KEYWORDS="*"
+IUSE="test"
+
+RDEPEND="dev-python/convertdate[${PYTHON_USEDEP}]
+	dev-python/hijri-converter[${PYTHON_USEDEP}]
+	dev-python/jdatetime[${PYTHON_USEDEP}]
 	dev-python/python-dateutil[${PYTHON_USEDEP}]
 	dev-python/pytz[${PYTHON_USEDEP}]
 	dev-python/regex[${PYTHON_USEDEP}]
-	dev-python/tzlocal[${PYTHON_USEDEP}]"
-SLOT="0"
-LICENSE="BSD"
-KEYWORDS="*"
+	dev-python/tzlocal[${PYTHON_USEDEP}]
+	dev-python/umalqurra[${PYTHON_USEDEP}]"
+DEPEND="${RDEPEND}"
+BDEPEND="test? ( dev-python/GitPython[${PYTHON_USEDEP}]
+		dev-python/parameterized[${PYTHON_USEDEP}]
+		dev-python/ruamel-yaml[${PYTHON_USEDEP}] )"
+
+distutils_enable_tests pytest
+
+EPYTEST_DESELECT=(
+	dateparser/date.py::dateparser.date.DateDataParser.get_date_data
+	dateparser/search/__init__.py::dateparser.search.search_dates
+)
+
+python_prepare_all() {
+	rm tests/test_{clean_api,date,date_parser,freshness_date_parser}.py \
+		tests/test_{languages,language_detect,pickle,search,settings}.py \
+		tests/test_timezone_parser.py || die "rm failed test"
+
+	distutils-r1_python_prepare_all
+}
+
+pkg_postinst() {
+	optfeature "operations on language files" dev-python/ruamel-yaml
+}

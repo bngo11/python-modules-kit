@@ -3,12 +3,16 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="setuptools"
+inherit distutils-r1
 
 DESCRIPTION="Async generators and context managers for Python 3.5+"
 HOMEPAGE="https://github.com/python-trio/async_generator https://pypi.org/project/async_generator/"
-SRC_URI="https://files.pythonhosted.org/packages/71/52/39d20e03abd0ac9159c162ec24b93fbcaa111e8400308f2465432495ca2b/async_generator-1.10-py3-none-any.whl -> async_generator-1.10-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/ce/b6/6fa6b3b598a03cba5e80f829e0dadbb49d7645f523d209b2fb7ea0bbb02a/async_generator-1.10.tar.gz -> async_generator-1.10.tar.gz"
 
+DEPEND=""
+IUSE=""
 SLOT="0"
-LICENSE="Apache-2.0 MIT"
+LICENSE="|| ( Apache-2.0 MIT )"
 KEYWORDS="*"
+S="${WORKDIR}/async_generator-1.10"

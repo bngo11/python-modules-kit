@@ -3,13 +3,17 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="flit"
+inherit distutils-r1
 
 DESCRIPTION="PEP 621 metadata parsing"
 HOMEPAGE="https://pypi.org/project/pyproject-metadata/"
-SRC_URI="https://files.pythonhosted.org/packages/b9/8e/d883718e872abc214ba053f60f7e6edc2abd5ffbd1544beb01a9c92ddd3c/pyproject_metadata-0.12.1-py3-none-any.whl -> pyproject_metadata-0.12.1-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/4f/76/1cae539918a7b1746d624c2f01560b793c22cd8c081157505bb9bbf0e34d/pyproject_metadata-0.12.1.tar.gz -> pyproject_metadata-0.12.1.tar.gz"
 
+DEPEND=""
 RDEPEND="dev-python/packaging[${PYTHON_USEDEP}]"
+IUSE=""
 SLOT="0"
 LICENSE="MIT"
 KEYWORDS="*"
+S="${WORKDIR}/pyproject_metadata-0.12.1"

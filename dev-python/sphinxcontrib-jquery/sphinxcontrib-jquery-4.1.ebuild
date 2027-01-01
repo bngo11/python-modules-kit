@@ -2,14 +2,17 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+PYTHON_COMPAT=( python3+ pypy )
+DISTUTILS_USE_PEP517="flit"
+inherit distutils-r1
 
 DESCRIPTION="Extension to include jQuery on newer Sphinx releases"
 HOMEPAGE="https://github.com/sphinx-contrib/jquery/ https://pypi.org/project/sphinxcontrib-jquery/"
-SRC_URI="https://files.pythonhosted.org/packages/76/85/749bd22d1a68db7291c89e2ebca53f4306c3f205853cf31e9de279034c3c/sphinxcontrib_jquery-4.1-py2.py3-none-any.whl -> sphinxcontrib_jquery-4.1-py2.py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/de/f3/aa67467e051df70a6330fe7770894b3e4f09436dea6881ae0b4f3d87cad8/sphinxcontrib-jquery-4.1.tar.gz -> sphinxcontrib-jquery-4.1.tar.gz"
 
-RDEPEND="dev-python/sphinx[${PYTHON_USEDEP}]"
+DEPEND=""
+IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
+S="${WORKDIR}/sphinxcontrib-jquery-4.1"

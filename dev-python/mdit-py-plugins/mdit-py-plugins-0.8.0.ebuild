@@ -3,13 +3,17 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="flit"
+inherit distutils-r1
 
 DESCRIPTION="Collection of plugins for markdown-it-py"
 HOMEPAGE="https://github.com/executablebooks/mdit-py-plugins https://pypi.org/project/mdit-py-plugins/"
-SRC_URI="https://files.pythonhosted.org/packages/14/48/4e237c2bdf843b527a6f5ef23681974335ff92653b5729290d9d44539916/mdit_py_plugins-0.8.0-py3-none-any.whl -> mdit_py_plugins-0.8.0-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/29/89/fdbd5e6b47375564709eacb00d1c546e5f707d2a4e834e40ba8e7f77460d/mdit_py_plugins-0.8.0.tar.gz -> mdit_py_plugins-0.8.0.tar.gz"
 
-RDEPEND="dev-python/markdown-it-py[${PYTHON_USEDEP}]"
+DEPEND=""
+RDEPEND=">=dev-python/markdown-it-py-4[${PYTHON_USEDEP}]"
+IUSE=""
 SLOT="0"
 LICENSE="MIT"
 KEYWORDS="*"
+S="${WORKDIR}/mdit_py_plugins-0.8.0"

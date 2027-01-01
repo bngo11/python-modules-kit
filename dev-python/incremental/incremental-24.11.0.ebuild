@@ -2,14 +2,28 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517=standalone
+PYTHON_COMPAT=( python3+ pypy3 )
 
-DESCRIPTION="A CalVer version manager that supports the future."
-HOMEPAGE="https://github.com/twisted/incremental https://pypi.org/project/Incremental/"
-SRC_URI="https://files.pythonhosted.org/packages/1d/55/0f4df2a44053867ea9cbea73fc588b03c55605cd695cee0a3d86f0029cb2/incremental-24.11.0-py3-none-any.whl -> incremental-24.11.0-py3-none-any.whl"
+inherit distutils-r1
 
-RDEPEND="dev-python/packaging[${PYTHON_USEDEP}]"
-SLOT="0"
+DESCRIPTION="Incremental is a small library that versions your Python projects"
+HOMEPAGE="https://github.com/twisted/incremental https://pypi.org/project/incremental/"
+SRC_URI="https://files.pythonhosted.org/packages/ef/3c/82e84109e02c492f382c711c58a3dd91badda6d746def81a1465f74dc9f5/incremental-24.11.0.tar.gz -> incremental-24.11.0.tar.gz"
+
 LICENSE="MIT"
+SLOT="0"
 KEYWORDS="*"
+IUSE="test"
+RESTRICT="!test? ( test )"
+
+RDEPEND="
+	dev-python/click[${PYTHON_USEDEP}]
+	dev-python/setuptools[${PYTHON_USEDEP}]"
+BDEPEND="
+	test? ( dev-python/twisted[${PYTHON_USEDEP}] )"
+
+python_test() {
+	"${EPYTHON}" -m twisted.trial incremental ||
+		die "Tests failed on ${EPYTHON}"
+}

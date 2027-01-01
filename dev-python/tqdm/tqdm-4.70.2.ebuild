@@ -3,12 +3,18 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="setuptools"
+inherit distutils-r1
 
 DESCRIPTION="Fast, Extensible Progress Meter"
 HOMEPAGE="https://pypi.org/project/tqdm/"
-SRC_URI="https://files.pythonhosted.org/packages/62/3b/1be88874b4a3ba59026e1eb28bf3a1e9b56641162e86cbfd38baeb3282d9/tqdm-4.70.2-py3-none-any.whl -> tqdm-4.70.2-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/68/5d/76f17d96e65e5f163a14e16be5e52e6b86aab549c9fd36a016e731256081/tqdm-4.70.2.tar.gz -> tqdm-4.70.2.tar.gz"
 
+DEPEND="
+	dev-python/setuptools[${PYTHON_USEDEP}]
+	dev-python/setuptools_scm[${PYTHON_USEDEP}]"
+IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
+S="${WORKDIR}/tqdm-4.70.2"

@@ -3,12 +3,16 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="flit"
+inherit distutils-r1
 
 DESCRIPTION="Composable command line interface toolkit"
 HOMEPAGE="https://github.com/pallets/click/ https://pypi.org/project/click/"
-SRC_URI="https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl -> click-8.5.1-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/45/37/edbf1b0707709013c0cf2e8317e03d97ed29bf4cac709fe328904ae92a38/click-8.5.1.tar.gz -> click-8.5.1.tar.gz"
 
+DEPEND=""
+IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
+S="${WORKDIR}/click-8.5.1"

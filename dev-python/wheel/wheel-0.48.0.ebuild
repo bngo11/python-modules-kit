@@ -2,14 +2,18 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+PYTHON_COMPAT=( python3+ pypy3 pypy )
+DISTUTILS_USE_PEP517="flit"
+inherit distutils-r1
 
-DESCRIPTION="Command line tool for manipulating wheel files"
+DESCRIPTION="reference implementation of the Python wheel packaging standard, as defined in PEP 427"
 HOMEPAGE="https://github.com/pypa/wheel https://pypi.org/project/wheel/"
-SRC_URI="https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl -> wheel-0.48.0-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/d0/20/50ed6bdf27dec98b568a8ae25dc599f35baa3d9709f9e83fd1edb56b9a90/wheel-0.48.0.tar.gz -> wheel-0.48.0.tar.gz"
 
-RDEPEND="dev-python/packaging[${PYTHON_USEDEP}]"
+DEPEND=""
+RDEPEND="python_targets_python2_7? ( dev-python/wheel-compat )"
+IUSE="python_targets_python2_7"
 SLOT="0"
 LICENSE="MIT"
 KEYWORDS="*"
+S="${WORKDIR}/wheel-0.48.0"

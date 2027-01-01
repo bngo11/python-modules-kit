@@ -2,13 +2,20 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517=setuptools
+PYTHON_COMPAT=( python3+ pypy3 )
+
+inherit distutils-r1
 
 DESCRIPTION="Emoji for Python"
-HOMEPAGE="https://pypi.org/project/emoji/"
-SRC_URI="https://files.pythonhosted.org/packages/fd/8a/75e3177f374877b19dd3112820b071836ad1100f9f58424630b4783519bc/emoji-2.16.0-py3-none-any.whl -> emoji-2.16.0-py3-none-any.whl"
+HOMEPAGE="
+	https://github.com/carpedm20/emoji/
+	https://pypi.org/project/emoji/
+"
+SRC_URI="https://files.pythonhosted.org/packages/34/01/a25a9c13e2f8945d06b219e08e88a5dd8a504ad1a79f872f25d6814f498c/emoji-2.16.0.tar.gz -> emoji-2.16.0.tar.gz"
 
-SLOT="0"
 LICENSE="BSD"
+SLOT="0"
 KEYWORDS="*"
+
+distutils_enable_tests pytest

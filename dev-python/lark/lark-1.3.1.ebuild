@@ -3,12 +3,24 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="setuptools"
+inherit distutils-r1
 
-DESCRIPTION="a modern parsing library"
-HOMEPAGE="https://github.com/lark-parser/lark https://pypi.org/project/lark/"
-SRC_URI="https://files.pythonhosted.org/packages/82/3d/14ce75ef66813643812f3093ab17e46d3a206942ce7376d31ec2d36229e7/lark-1.3.1-py3-none-any.whl -> lark-1.3.1-py3-none-any.whl"
+DESCRIPTION="Parsing toolkit for Python, built with a focus on ergonomics, performance and modularity."
+HOMEPAGE="https://pypi.org/project/lark"
+SRC_URI="https://github.com/lark-parser/lark/tarball/f79772cd4c6d2076b5dc01f399dbb816cc484f77 -> lark-1.3.1-f79772c.tar.gz
+"
 
+DEPEND=""
+RDEPEND=""
+
+IUSE=""
 SLOT="0"
-LICENSE="MIT"
+LICENSE="BSD"
 KEYWORDS="*"
+
+post_src_unpack() {
+	if [ ! -d "${S}" ]; then
+		mv "${WORKDIR}"/lark-parser-* "$S" || die
+	fi
+}

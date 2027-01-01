@@ -2,13 +2,17 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+PYTHON_COMPAT=( python3+ pypy )
+DISTUTILS_USE_PEP517="flit"
+inherit distutils-r1
 
 DESCRIPTION="sphinxcontrib-devhelp is a sphinx extension which outputs Devhelp documents"
 HOMEPAGE="https://www.sphinx-doc.org/ https://pypi.org/project/sphinxcontrib-devhelp/"
-SRC_URI="https://files.pythonhosted.org/packages/35/7a/987e583882f985fe4d7323774889ec58049171828b58c2217e7f79cdf44e/sphinxcontrib_devhelp-2.0.0-py3-none-any.whl -> sphinxcontrib_devhelp-2.0.0-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/f6/d2/5beee64d3e4e747f316bae86b55943f51e82bb86ecd325883ef65741e7da/sphinxcontrib_devhelp-2.0.0.tar.gz -> sphinxcontrib_devhelp-2.0.0.tar.gz"
 
+DEPEND=""
+IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
+S="${WORKDIR}/sphinxcontrib_devhelp-2.0.0"

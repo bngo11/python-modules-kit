@@ -3,12 +3,16 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit python-wheel
+DISTUTILS_USE_PEP517="poetry"
+inherit distutils-r1
 
 DESCRIPTION="Style preserving TOML library"
 HOMEPAGE="https://github.com/python-poetry/tomlkit https://pypi.org/project/tomlkit/"
-SRC_URI="https://files.pythonhosted.org/packages/c3/49/6b0a22e69c844c0b18cb66c206bdd791693d0cf845badc5f84e6448f2192/tomlkit-0.15.3-py3-none-any.whl -> tomlkit-0.15.3-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/c9/85/4a7c68111c057a6498f5bc721ef93b388b420bb31d7020759f18a5f0c2ec/tomlkit-0.15.3.tar.gz -> tomlkit-0.15.3.tar.gz"
 
+DEPEND=""
+IUSE=""
 SLOT="0"
 LICENSE="MIT"
 KEYWORDS="*"
+S="${WORKDIR}/tomlkit-0.15.3"
