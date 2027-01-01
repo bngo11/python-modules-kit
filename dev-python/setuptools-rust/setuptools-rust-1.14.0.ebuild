@@ -10,7 +10,7 @@ HOMEPAGE="https://github.com/PyO3/setuptools-rust https://pypi.org/project/setup
 SRC_URI="https://files.pythonhosted.org/packages/46/bc/5f817f9dda733e4d6d99e7890fdb9027779ec04e4f6581e0dc1d3a04b139/setuptools_rust-1.14.0-py3-none-any.whl -> setuptools_rust-1.14.0-py3-none-any.whl"
 
 RDEPEND="
-	dev-python/semantic_version[${PYTHON_USEDEP}]
+	dev-python/semantic-version[${PYTHON_USEDEP}]
 	dev-python/setuptools[${PYTHON_USEDEP}]"
 SLOT="0"
 LICENSE="MIT"

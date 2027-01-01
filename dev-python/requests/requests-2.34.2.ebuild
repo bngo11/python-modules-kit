@@ -11,7 +11,7 @@ SRC_URI="https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f11
 
 RDEPEND="
 	dev-python/certifi[${PYTHON_USEDEP}]
-	dev-python/charset_normalizer[${PYTHON_USEDEP}]
+	dev-python/charset-normalizer[${PYTHON_USEDEP}]
 	dev-python/idna[${PYTHON_USEDEP}]
 	dev-python/urllib3[${PYTHON_USEDEP}]"
 SLOT="0"

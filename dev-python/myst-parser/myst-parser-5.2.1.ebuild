@@ -11,7 +11,7 @@ SRC_URI="https://files.pythonhosted.org/packages/fa/5c/cea001df25d444919aa4eadc5
 
 RDEPEND="
 	dev-python/docutils[${PYTHON_USEDEP}]
-	dev-python/jinja[${PYTHON_USEDEP}]
+	dev-python/jinja2[${PYTHON_USEDEP}]
 	dev-python/markdown-it-py[${PYTHON_USEDEP}]
 	dev-python/mdit-py-plugins[${PYTHON_USEDEP}]
 	dev-python/pyyaml[${PYTHON_USEDEP}]

@@ -11,7 +11,7 @@ SRC_URI="https://files.pythonhosted.org/packages/5f/48/1f85cee4b7b4f40b9b814b1fe
 
 RDEPEND="
 	dev-python/hatchling[${PYTHON_USEDEP}]
-	dev-python/setuptools_scm[${PYTHON_USEDEP}]"
+	dev-python/setuptools-scm[${PYTHON_USEDEP}]"
 SLOT="0"
 LICENSE="MIT"
 KEYWORDS="*"
