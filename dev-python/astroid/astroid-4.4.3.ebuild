@@ -7,7 +7,7 @@ inherit distutils-r1
 
 DESCRIPTION="Abstract Syntax Tree for logilab packages"
 HOMEPAGE="https://pypi.org/project/astroid/"
-SRC_URI="https://files.pythonhosted.org/packages/29/c5/305d7512148b4d40b012a34edd6d448e27532bc2070d206ef0d1b503b574/astroid-4.4.2.tar.gz -> astroid-4.4.2.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/6a/73/ebfbb653e401078713636c1f0a6a7b10992f7de8f4590fa530a1b5ec6a7e/astroid-4.4.3.tar.gz -> astroid-4.4.3.tar.gz"
 
 DEPEND=""
 RDEPEND="
@@ -20,4 +20,4 @@ IUSE="test"
 SLOT="0"
 LICENSE="LGPL-2.1"
 KEYWORDS="*"
-S="${WORKDIR}/astroid-4.4.2"
+S="${WORKDIR}/astroid-4.4.3"
