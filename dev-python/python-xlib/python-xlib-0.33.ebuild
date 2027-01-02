@@ -3,6 +3,7 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ pypy3 )
+DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1 virtualx
 
 DESCRIPTION="A fully functional X client library for Python, written in Python"
@@ -27,6 +28,12 @@ post_src_unpack() {
 	if [ ! -d "${S}" ]; then
 		mv "${WORKDIR}"/python-xlib-* "$S" || die
 	fi
+}
+
+python_prepare_all() {
+	# Remove pkg_resources check removed in setuptools >= 82
+	sed -i -e '/pkg_resources/d' -e '/setuptools_require/d' setup.py || die
+	distutils-r1_python_prepare_all
 }
 
 python_compile_all() {

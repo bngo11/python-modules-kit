@@ -2,7 +2,7 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python2+ pypy3 pypy )
+PYTHON_COMPAT=( python3+ )
 DISTUTILS_USE_PEP517="flit"
 inherit distutils-r1
 

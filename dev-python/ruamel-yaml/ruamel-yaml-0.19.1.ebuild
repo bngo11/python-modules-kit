@@ -3,6 +3,7 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
+DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="YAML parser/emitter that supports roundtrip preservation of comments, seq/map flow style, and map key order"
@@ -18,14 +19,14 @@ KEYWORDS="*"
 S="${WORKDIR}/ruamel.yaml-0.19.1"
 
 python_install() {
-	distutils-r1_python_install --single-version-externally-managed
+	distutils-r1_python_install
 	find "${ED}" -name '*.pth' -delete || die
 }
 
 python_test() {
 	# This file produced by setup.py breaks finding system-wide installed ruamel.std.pthlib
 	# due to shared namespace
-	rm "${BUILD_DIR}/lib/ruamel/__init__.py" || die
+	rm -f "${BUILD_DIR}/lib/ruamel/__init__.py" || die
 
 	py.test -v _test/test_*.py || die
 }
