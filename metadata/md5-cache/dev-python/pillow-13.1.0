@@ -10,6 +10,6 @@ LICENSE=HPND
 RDEPEND=dev-python/olefile[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] dev-python/pybind11[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
 REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
 SLOT=0
-SRC_URI=https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz -> pillow-13.0.0.tar.gz
+SRC_URI=https://files.pythonhosted.org/packages/4a/ad/643c34dbd35d4a5e2b4959322b17e7d0f2764aeafc8d878a6b6fc8fc3dd2/pillow-13.1.0.tar.gz -> pillow-13.1.0.tar.gz
 _eclasses_=distutils-r1	6e1f768d946e16ef48112e370ef9d101	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
-_md5_=b96a169799f4bf1fbd5bc8e52f8fb6dc
+_md5_=61335b629fffbcfb2d0a9e21e9baa934

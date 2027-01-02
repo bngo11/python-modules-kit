@@ -3,29 +3,12 @@
 EAPI=7
 
 PYTHON_COMPAT=( python3+ )
-inherit distutils-r1
+inherit python-wheel
 
-DESCRIPTION="YAML parser/emitter that supports roundtrip preservation of comments, seq/map flow style, and map key order"
+DESCRIPTION="ruamel.yaml is a YAML parser/emitter that supports roundtrip preservation of comments, seq/map flow style, and map key order"
 HOMEPAGE="https://sourceforge.net/p/ruamel-yaml/ https://pypi.org/project/ruamel.yaml/"
-SRC_URI="https://files.pythonhosted.org/packages/c7/3b/ebda527b56beb90cb7652cb1c7e4f91f48649fbcd8d2eb2fb6e77cd3329b/ruamel_yaml-0.19.1.tar.gz -> ruamel_yaml-0.19.1.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/b8/0c/51f6841f1d84f404f92463fc2b1ba0da357ca1e3db6b7fbda26956c3b82a/ruamel_yaml-0.19.1-py3-none-any.whl -> ruamel_yaml-0.19.1-py3-none-any.whl"
 
-DEPEND="dev-python/setuptools[${PYTHON_USEDEP}]"
-RDEPEND="test? ( dev-python/flake8[${PYTHON_USEDEP}] dev-python/pytest[${PYTHON_USEDEP}] dev-python/ruamel-std-pathlib[${PYTHON_USEDEP}] )"
-IUSE="test"
 SLOT="0"
 LICENSE="MIT"
 KEYWORDS="*"
-S="${WORKDIR}/ruamel.yaml-0.19.1"
-
-python_install() {
-	distutils-r1_python_install --single-version-externally-managed
-	find "${ED}" -name '*.pth' -delete || die
-}
-
-python_test() {
-	# This file produced by setup.py breaks finding system-wide installed ruamel.std.pthlib
-	# due to shared namespace
-	rm "${BUILD_DIR}/lib/ruamel/__init__.py" || die
-
-	py.test -v _test/test_*.py || die
-}

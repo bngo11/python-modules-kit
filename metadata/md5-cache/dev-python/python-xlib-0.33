@@ -1,15 +1,14 @@
-BDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) python_targets_pypy3? ( >=dev-python/pypy3-7.3.0:0= ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-)] >=dev-python/setuptools-42.0.2[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-)] test? ( !prefix? ( x11-base/xorg-server[xvfb] ) x11-apps/xhost )
-DEFINED_PHASES=compile configure install prepare test
-DEPEND=doc? ( sys-apps/texinfo ) dev-python/setuptools_scm[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-)] dev-python/packaging[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-)]
-DESCRIPTION=A fully functional X client library for Python, written in Python
+BDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+DEFINED_PHASES=compile install prepare unpack
+DESCRIPTION=Python X Library
 EAPI=7
-HOMEPAGE=https://github.com/python-xlib/python-xlib
-IUSE=doc test python_targets_python3_14 python_targets_python3_12 python_targets_pypy3 test
+HOMEPAGE=https://github.com/python-xlib/python-xlib https://pypi.org/project/python-xlib/
+IUSE=python_targets_python3_14 python_targets_python3_12
 KEYWORDS=*
 LICENSE=LGPL-2+
-RDEPEND=dev-python/six[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-)] test? ( dev-python/mock[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-)] ) python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) python_targets_pypy3? ( >=dev-python/pypy3-7.3.0:0= ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-)]
-REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 python_targets_pypy3 )
+RDEPEND=dev-python/six[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
 SLOT=0
-SRC_URI=https://github.com/python-xlib/python-xlib/tarball/4e8bbf8fc4941e5da301a8b3db8d27e98de68666 -> python-xlib-0.33-4e8bbf8.tar.gz
-_eclasses_=distutils-r1	6e1f768d946e16ef48112e370ef9d101	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	virtualx	401b718cc14d43a5a7fbe062c4851ba5
-_md5_=e54057b8291ebd93cee1ae8381f57a26
+SRC_URI=https://files.pythonhosted.org/packages/fc/b8/ff33610932e0ee81ae7f1269c890f697d56ff74b9f5b2ee5d9b7fa2c5355/python_xlib-0.33-py2.py3-none-any.whl -> python_xlib-0.33-py2.py3-none-any.whl
+_eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	python-wheel	aa2630941762a316ec1be9f3bc3b6364	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=f2fcfc0484ab94d7ec4120d28d7c0def

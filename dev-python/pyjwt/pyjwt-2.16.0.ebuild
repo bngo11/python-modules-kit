@@ -7,7 +7,7 @@ inherit python-wheel
 
 DESCRIPTION="JSON Web Token implementation in Python"
 HOMEPAGE="https://github.com/jpadilla/pyjwt https://pypi.org/project/PyJWT/"
-SRC_URI="https://files.pythonhosted.org/packages/50/ca/44de4e75f8aadc457f0634be3b542815078ded46dca30efb960edeecad6e/pyjwt-2.15.1-py3-none-any.whl -> pyjwt-2.15.1-py3-none-any.whl"
+SRC_URI="https://files.pythonhosted.org/packages/95/1d/0b80d5bc6d62f282ca49a57572f9f689d8862395cab93b041463e97d397d/pyjwt-2.16.0-py3-none-any.whl -> pyjwt-2.16.0-py3-none-any.whl"
 
 SLOT="0"
 LICENSE="MIT"

@@ -1,14 +1,14 @@
-BDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) python_targets_pypy3? ( >=dev-python/pypy3-7.3.0:0= ) python_targets_python2_7? ( >=dev-lang/python-2.7.5-r2:2.7 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,python_targets_python2_7(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-),-python_single_target_python2_7(-)] >=dev-python/setuptools-42.0.2[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,python_targets_python2_7(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-),-python_single_target_python2_7(-)]
-DEFINED_PHASES=compile configure install prepare test
+BDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+DEFINED_PHASES=compile install prepare unpack
 DESCRIPTION=A tiny CSS parser
 EAPI=7
 HOMEPAGE=https://www.courtbouillon.org/tinycss2 https://pypi.org/project/tinycss2/
-IUSE=python_targets_python3_14 python_targets_python3_12 python_targets_pypy3 python_targets_python2_7
+IUSE=python_targets_python3_14 python_targets_python3_12
 KEYWORDS=*
 LICENSE=BSD
-RDEPEND=dev-python/webencodings[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,python_targets_python2_7(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-),-python_single_target_python2_7(-)] python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) python_targets_pypy3? ( >=dev-python/pypy3-7.3.0:0= ) python_targets_python2_7? ( >=dev-lang/python-2.7.5-r2:2.7 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,python_targets_pypy3(-)?,python_targets_python2_7(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-),-python_single_target_pypy3(-),-python_single_target_python2_7(-)]
-REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 python_targets_pypy3 python_targets_python2_7 )
+RDEPEND=dev-python/webencodings[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
 SLOT=0
-SRC_URI=https://files.pythonhosted.org/packages/a3/ae/2ca4913e5c0f09781d75482874c3a95db9105462a92ddd303c7d285d3df2/tinycss2-1.5.1.tar.gz -> tinycss2-1.5.1.tar.gz
-_eclasses_=distutils-r1	6e1f768d946e16ef48112e370ef9d101	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
-_md5_=2d75705e6e4fe4b5975dc98370c8fdba
+SRC_URI=https://files.pythonhosted.org/packages/60/45/c7b5c3168458db837e8ceab06dc77824e18202679d0463f0e8f002143a97/tinycss2-1.5.1-py3-none-any.whl -> tinycss2-1.5.1-py3-none-any.whl
+_eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	python-wheel	aa2630941762a316ec1be9f3bc3b6364	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=9d077c1d023fe3bd86dbc5a5d4e41880

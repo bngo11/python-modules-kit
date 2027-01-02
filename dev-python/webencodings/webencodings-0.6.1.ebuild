@@ -2,17 +2,13 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python2+ pypy3 pypy )
-DISTUTILS_USE_PEP517="flit"
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="Character encoding aliases for legacy web content"
 HOMEPAGE="https://github.com/CourtBouillon/webencodings https://pypi.org/project/webencodings/"
-SRC_URI="https://files.pythonhosted.org/packages/d5/a0/8fd707bcb776a7be556bad06a2ea5fb9bd519df78ef8e26f70ccf0f38bff/webencodings-0.6.1.tar.gz -> webencodings-0.6.1.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/77/c6/040cbc72480d789a5f40d63fb484d3106554c4dfa2d2b70ad5022057750f/webencodings-0.6.1-py3-none-any.whl -> webencodings-0.6.1-py3-none-any.whl"
 
-DEPEND=""
-IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
-S="${WORKDIR}/webencodings-0.6.1"

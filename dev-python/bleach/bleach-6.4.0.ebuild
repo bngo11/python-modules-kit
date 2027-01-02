@@ -2,20 +2,14 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python2+ pypy3 pypy )
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="An easy safelist-based HTML-sanitizing tool."
 HOMEPAGE="https://github.com/mozilla/bleach https://pypi.org/project/bleach/"
-SRC_URI="https://files.pythonhosted.org/packages/48/3c/e12ac860709702bd5ebeb9b56a4fe334f1001246ee1b8f2b7ee28912df7d/bleach-6.4.0.tar.gz -> bleach-6.4.0.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/58/9d/40b6267367182187139a4000b82a3b287d84d745bccd808e75d916920e9d/bleach-6.4.0-py3-none-any.whl -> bleach-6.4.0-py3-none-any.whl"
 
-DEPEND=""
-RDEPEND="
-	>=dev-python/six-1.9.0[${PYTHON_USEDEP}]
-	dev-python/webencodings[${PYTHON_USEDEP}]
-	dev-python/tinycss2[${PYTHON_USEDEP}]"
-IUSE=""
+RDEPEND="dev-python/webencodings[${PYTHON_USEDEP}]"
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/bleach-6.4.0"

@@ -2,17 +2,14 @@
 
 EAPI=7
 
-PYTHON_COMPAT=( python2+ pypy3 pypy )
-inherit distutils-r1
+PYTHON_COMPAT=( python3+ )
+inherit python-wheel
 
 DESCRIPTION="A tiny CSS parser"
 HOMEPAGE="https://www.courtbouillon.org/tinycss2 https://pypi.org/project/tinycss2/"
-SRC_URI="https://files.pythonhosted.org/packages/a3/ae/2ca4913e5c0f09781d75482874c3a95db9105462a92ddd303c7d285d3df2/tinycss2-1.5.1.tar.gz -> tinycss2-1.5.1.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/60/45/c7b5c3168458db837e8ceab06dc77824e18202679d0463f0e8f002143a97/tinycss2-1.5.1-py3-none-any.whl -> tinycss2-1.5.1-py3-none-any.whl"
 
-DEPEND=""
 RDEPEND="dev-python/webencodings[${PYTHON_USEDEP}]"
-IUSE=""
 SLOT="0"
 LICENSE="BSD"
 KEYWORDS="*"
-S="${WORKDIR}/tinycss2-1.5.1"
